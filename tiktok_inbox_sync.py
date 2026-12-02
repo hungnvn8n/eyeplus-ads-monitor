@@ -113,6 +113,17 @@ def _token() -> str:
     return tok
 
 
+class TokenHong(RuntimeError):
+    """Pancake từ chối token. Phải ném ra chứ không nuốt — xem _get()."""
+
+
+# Pancake trả lỗi KÈM HTTP 200, không phải mã lỗi HTTP. Nuốt mấy mã này là
+# đồng bộ im lặng ghi 0 dòng, đúng sự cố 02/12/2026: token bị vô hiệu hoá phía
+# Pancake (dù hạn trong token còn tới 30/12) nên inbox TikTok đứng 31 tiếng mà
+# không ai hay. 106 = token sai/hết hiệu lực, 190 = phiên đăng nhập hỏng.
+LOI_TOKEN = {106, 190}
+
+
 def _get(path: str, params: dict, tries: int = 4):
     """GET Pancake API. Lùi dần khi bị 429 — giới hạn nhịp của họ khá chặt."""
     url = f"{API}/{PAGE_ID}/{path}?" + urllib.parse.urlencode({"access_token": _token(), **params})
@@ -120,10 +131,20 @@ def _get(path: str, params: dict, tries: int = 4):
         try:
             with urllib.request.urlopen(url, timeout=40) as r:
                 body = json.loads(r.read().decode())
-            if isinstance(body, dict) and body.get("error_code") == 429:
-                time.sleep(5 * (i + 1))
-                continue
+            if isinstance(body, dict):
+                ma = body.get("error_code")
+                if ma == 429:
+                    time.sleep(5 * (i + 1))
+                    continue
+                if ma in LOI_TOKEN:
+                    raise TokenHong(
+                        f"Pancake từ chối token (error_code={ma}: "
+                        f"{body.get('message') or 'không rõ'}). Lấy token mới rồi "
+                        f"đặt lại biến PANCAKE_JWT."
+                    )
             return body
+        except TokenHong:
+            raise
         except Exception as e:
             if i == tries - 1:
                 log.warning(f"  GET {path} lỗi: {e}")
