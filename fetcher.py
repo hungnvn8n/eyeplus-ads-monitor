@@ -4,12 +4,17 @@ Account IDs hardcode khớp với fb_chatbot/content_dashboard.py AD_ACCOUNTS.
 Tokens đọc từ env: FB_TOKEN_BM1, FB_TOKEN_BM2, FB_TOKEN_BM3.
 """
 
+import logging
 import os
 from datetime import date, datetime, timedelta
 from typing import Optional
 
 import json
 import requests
+
+import fb_cache
+
+log = logging.getLogger("fetcher")
 
 FB_API_VERSION = "v19.0"
 FB_BASE_URL = f"https://graph.facebook.com/{FB_API_VERSION}"
@@ -42,17 +47,37 @@ def graph_nhieu_id(token: str, danh_sach, fields: str, timeout: int = 30) -> dic
                 "batch": json.dumps(goi),
             })
             phan_hoi = r.json()
-        except Exception:
+        except Exception as e:
+            log.warning("Facebook: cả lô %d mã hỏng (%s) — %s", len(lo), fields.split(",")[0], e)
             continue
         if not isinstance(phan_hoi, list):
-            continue          # lỗi cấp lô (khoá sai, hết hạn mức…)
+            # Lỗi cấp lô: khoá sai, hết hạn mức, Facebook chặn tạm. Phải kêu
+            # lên — trước đây bỏ qua lặng lẽ nên cột Ngân sách/ngày mất số cả
+            # tháng mà không ai biết (xem lại 08/12/2026).
+            loi = (phan_hoi or {}).get("error", {}) if isinstance(phan_hoi, dict) else {}
+            log.warning(
+                "Facebook CHẶN cả lô %d mã khi hỏi `%s`: mã %s · %s",
+                len(lo), fields, loi.get("code", "?"), loi.get("message", phan_hoi),
+            )
+            continue
+        hong = {}
         for ma, muc in zip(lo, phan_hoi):
             if not isinstance(muc, dict) or muc.get("code") != 200:
-                continue      # mã đã xoá hoặc không có quyền — bỏ qua riêng nó
+                # Mã đã xoá, không có quyền, hoặc bị chặn riêng. Gom lại báo
+                # một dòng thay vì im lặng.
+                ma_loi = (muc or {}).get("code", "rỗng") if isinstance(muc, dict) else "rỗng"
+                hong[ma_loi] = hong.get(ma_loi, 0) + 1
+                continue
             try:
                 ra[ma] = json.loads(muc.get("body") or "{}")
             except Exception:
-                pass
+                hong["body hỏng"] = hong.get("body hỏng", 0) + 1
+        if hong:
+            log.warning(
+                "Facebook từ chối %d/%d mã khi hỏi `%s`: %s",
+                sum(hong.values()), len(lo), fields.split(",")[0],
+                ", ".join(f"{v} mã lỗi {k}" for k, v in hong.items()),
+            )
     return ra
 
 
@@ -202,12 +227,24 @@ def fetch_account_ads(account: dict, date_from: str, date_to: Optional[str] = No
             a["vung"] = t.get("vung", "")
             a["loai_tru_tt"] = bool(t.get("loai_tru_tt"))
             a["loai_tru_ten"] = t.get("loai_tru_ten", "")
+            # Ngân sách chiến dịch (CBO) đã hỏi kèm ở lượt trên — không gọi riêng nữa.
+            a["campaign_daily_budget"] = int(t.get("camp_daily_budget") or 0)
 
-        # Fetch campaign-level daily_budget (CBO)
-        unique_camp_ids = list({a["campaign_id"] for a in ads if a.get("campaign_id")})
-        camp_budgets = _fetch_campaign_budgets(token, unique_camp_ids)
-        for a in ads:
-            a["campaign_daily_budget"] = int((camp_budgets.get(a.get("campaign_id")) or {}).get("daily_budget") or 0)
+        # Chiến dịch nào chưa có số (nhóm quảng cáo đã xoá, Facebook trả thiếu…)
+        # thì mới hỏi bù — thường là danh sách rỗng.
+        thieu = sorted({
+            a["campaign_id"] for a in ads
+            if a.get("campaign_id") and not a.get("campaign_daily_budget")
+            and not a.get("adset_daily_budget")
+        })
+        if thieu:
+            log.info("Hỏi bù ngân sách cho %d chiến dịch chưa có số", len(thieu))
+            camp_budgets = _fetch_campaign_budgets(token, thieu)
+            for a in ads:
+                if not a.get("campaign_daily_budget"):
+                    a["campaign_daily_budget"] = int(
+                        (camp_budgets.get(a.get("campaign_id")) or {}).get("daily_budget") or 0
+                    )
 
         # Ghi vùng thật vào sổ dùng chung — trang Hộp thư và nhật ký chỉnh sửa
         # chỉ có tên chiến dịch trong tay, không hỏi lại Facebook được.
@@ -241,16 +278,30 @@ def _fetch_campaign_budgets(token: str, campaign_ids: list) -> dict:
 
 
 def _fetch_ad_meta(token: str, ad_ids: list) -> dict:
-    """Batch fetch creative images + effective_status. Trả {ad_id: {thumb, full, effective_status}}."""
+    """Batch fetch creative images + effective_status. Trả {ad_id: {thumb, full, effective_status}}.
+
+    Trạng thái bật/tắt phải hỏi mới mỗi lần. Ảnh thì không: một quảng cáo đã
+    chạy thì ảnh của nó không đổi nữa, nên lần đầu hỏi xong là ghi vào sổ
+    (fb_cache) và những lần sau chỉ hỏi trạng thái — phần `creative{...}` là
+    khối nặng nhất trong cả vòng làm mới, bỏ được nó đỡ rất nhiều sức máy mà
+    Facebook tính vào hạn mức.
+    """
     out = {}
     BATCH = 50
-    fields = (
-        "effective_status,"
+    CREATIVE = (
         "creative{thumbnail_url,image_url,"
         "object_story_spec{link_data{picture},photo_data{url},video_data{image_url}}}"
     )
-    for i in range(0, len(ad_ids), BATCH):
-        batch = [aid for aid in ad_ids[i:i + BATCH] if aid]
+
+    ds = [str(x) for x in ad_ids if x]
+    anh_san = fb_cache.anh_lay(ds)
+    co_anh = [a for a in ds if a in anh_san]
+    chua_anh = [a for a in ds if a not in anh_san]
+
+    lich = [(co_anh, "effective_status"), (chua_anh, f"effective_status,{CREATIVE}")]
+    for danh_sach, fields in lich:
+      for i in range(0, len(danh_sach), BATCH):
+        batch = [aid for aid in danh_sach[i:i + BATCH] if aid]
         if not batch:
             continue
         data = graph_nhieu_id(token, batch, fields, timeout=30)
@@ -258,6 +309,15 @@ def _fetch_ad_meta(token: str, ad_ids: list) -> dict:
             continue
         for ad_id, ad in data.items():
             if not isinstance(ad, dict):
+                continue
+            if "creative" not in ad:
+                # Ảnh lấy từ sổ — chỉ cập nhật trạng thái bật/tắt.
+                cu = anh_san.get(str(ad_id)) or {}
+                out[str(ad_id)] = {
+                    "thumb": cu.get("thumb", ""),
+                    "full": cu.get("full", ""),
+                    "effective_status": ad.get("effective_status", "UNKNOWN"),
+                }
                 continue
             cr = ad.get("creative") or {}
             oss = (cr.get("object_story_spec") or {})
@@ -274,11 +334,17 @@ def _fetch_ad_meta(token: str, ad_ids: list) -> dict:
                 or ""
             )
             thumb = cr.get("thumbnail_url") or full
-            out[ad_id] = {
+            out[str(ad_id)] = {
                 "thumb": thumb,
                 "full": full,
                 "effective_status": ad.get("effective_status", "UNKNOWN"),
             }
+
+    # Ghi ảnh vừa hỏi được vào sổ để lần sau khỏi hỏi lại.
+    fb_cache.anh_ghi({
+        k: v for k, v in out.items()
+        if k in set(chua_anh) and (v.get("thumb") or v.get("full"))
+    })
     return out
 
 
@@ -289,7 +355,17 @@ _fetch_thumbnails = _fetch_ad_meta
 def _fetch_adset_targeting(token: str, adset_ids: list) -> dict:
     """Batch fetch adset.targeting → detect Advantage+ Audience + daily_budget.
 
-    Trả {adset_id: {is_advantage: bool, reason: str, daily_budget: int}}.
+    Trả {adset_id: {is_advantage: bool, reason: str, daily_budget: int,
+                    camp_daily_budget: int}}.
+
+    Hỏi LUÔN ngân sách của chiến dịch mẹ trong cùng lượt này (`campaign{...}`)
+    thay vì gọi thêm một lượt riêng. Lượt riêng đó là chỗ hỏng: khi hạn mức
+    gọi gần cạn, Facebook cho lượt đầu qua rồi chặn lượt sau, nên cam đặt tiền
+    ở chiến dịch (CBO) mất sạch số còn cam đặt tiền ở nhóm (ABO) vẫn hiện.
+
+    Tệp nhắm hiếm khi đổi nên được ghi nhớ lại (fb_cache, 24 giờ): nhóm nào đã
+    có trong sổ thì lượt này chỉ hỏi tiền, không kéo lại cả khối tệp nhắm —
+    nhẹ hẳn phần sức máy mà Facebook tính vào hạn mức.
 
     Logic Advantage+:
     - targeting.targeting_optimization == "expansion_all"  → Advantage detailed targeting
@@ -299,9 +375,20 @@ def _fetch_adset_targeting(token: str, adset_ids: list) -> dict:
     """
     out = {}
     BATCH = 50
-    fields = "targeting,daily_budget"  # whole targeting + adset daily_budget
-    for i in range(0, len(adset_ids), BATCH):
-        batch = [aid for aid in adset_ids[i:i + BATCH] if aid]
+    CAMP = "campaign{id,daily_budget,lifetime_budget}"
+
+    sach = fb_cache.nham_lay([str(x) for x in adset_ids if x])
+    nho_moi = {}
+
+    # Nhóm đã có tệp nhắm trong sổ → chỉ hỏi tiền (nhẹ).
+    # Nhóm chưa có → hỏi cả tệp nhắm (nặng), rồi ghi vào sổ.
+    co_san = [str(a) for a in adset_ids if a and str(a) in sach]
+    chua_co = [str(a) for a in adset_ids if a and str(a) not in sach]
+
+    lich = [(co_san, f"daily_budget,{CAMP}"), (chua_co, f"targeting,daily_budget,{CAMP}")]
+    for danh_sach, fields in lich:
+      for i in range(0, len(danh_sach), BATCH):
+        batch = [aid for aid in danh_sach[i:i + BATCH] if aid]
         if not batch:
             continue
         data = graph_nhieu_id(token, batch, fields, timeout=30)
@@ -309,6 +396,16 @@ def _fetch_adset_targeting(token: str, adset_ids: list) -> dict:
             continue
         for adset_id, info in data.items():
             if not isinstance(info, dict):
+                continue
+            camp = info.get("campaign") or {}
+            camp_bud = int(camp.get("daily_budget") or 0)
+            if "targeting" not in info:
+                # Nhóm lấy tệp nhắm từ sổ — chỉ cập nhật phần tiền.
+                cu = dict(sach.get(str(adset_id)) or {})
+                cu["daily_budget"] = int(info.get("daily_budget") or 0)
+                cu["camp_daily_budget"] = camp_bud
+                cu["camp_id"] = str(camp.get("id") or "")
+                out[str(adset_id)] = cu
                 continue
             t = info.get("targeting") or {}
             reasons = []
@@ -339,27 +436,46 @@ def _fetch_adset_targeting(token: str, adset_ids: list) -> dict:
                 for x in (t.get("excluded_custom_audiences") or [])
                 if x.get("id")
             ]
-            out[adset_id] = {
+            out[str(adset_id)] = {
                 "is_advantage": bool(reasons),
                 "reason": ",".join(reasons) if reasons else "manual",
                 "daily_budget": int(info.get("daily_budget") or 0),
+                "camp_daily_budget": camp_bud,
+                "camp_id": str(camp.get("id") or ""),
                 "vung": vung_tim_thay[0] if len(vung_tim_thay) == 1 else "",
                 "_loai_tru": loai_tru,
             }
 
-    _danh_dau_loai_tru_tuong_tac(token, out)
+    _danh_dau_loai_tru_tuong_tac(token, out, da_co_san=set(sach))
+
+    # Ghi vào sổ phần KHÔNG đổi theo giờ (tệp nhắm, vùng, tệp loại trừ).
+    # Tiền thì không ghi — lần nào cũng phải hỏi mới.
+    for aid, v in out.items():
+        if aid in sach:
+            continue
+        nho_moi[aid] = {
+            k: v[k] for k in ("is_advantage", "reason", "vung", "loai_tru_tt", "loai_tru_ten")
+            if k in v
+        }
+    fb_cache.nham_ghi(nho_moi)
     return out
 
 
-def _danh_dau_loai_tru_tuong_tac(token: str, targeting_map: dict) -> None:
+def _danh_dau_loai_tru_tuong_tac(token: str, targeting_map: dict,
+                                 da_co_san: Optional[set] = None) -> None:
     """Điền loai_tru_tt / loai_tru_ten cho từng adset trong targeting_map.
 
     Tệp "Tương tác" trên Facebook có subtype = ENGAGEMENT (tương tác Trang,
     Instagram, người xem video...). Hỏi thẳng subtype thay vì đoán theo tên.
+
+    `da_co_san` là những nhóm lấy tệp nhắm từ sổ ghi nhớ — đã có sẵn kết quả
+    nên bỏ qua, khỏi hỏi lại Facebook.
     """
+    da_co_san = da_co_san or set()
     tat_ca_id = sorted({
         a["id"]
-        for v in targeting_map.values()
+        for aid, v in targeting_map.items()
+        if aid not in da_co_san
         for a in (v.get("_loai_tru") or [])
     })
     subtype = {}
@@ -370,8 +486,13 @@ def _danh_dau_loai_tru_tuong_tac(token: str, targeting_map: dict) -> None:
             if isinstance(info, dict):
                 subtype[str(aid)] = (info.get("subtype") or "").upper()
 
-    for v in targeting_map.values():
+    for aid, v in targeting_map.items():
         ds = v.pop("_loai_tru", []) or []
+        if aid in da_co_san:
+            # Lấy từ sổ ghi nhớ — đã có loai_tru_tt / loai_tru_ten, giữ nguyên.
+            v.setdefault("loai_tru_tt", False)
+            v.setdefault("loai_tru_ten", "")
+            continue
         tt = [a for a in ds if subtype.get(a["id"]) == "ENGAGEMENT"]
         v["loai_tru_tt"] = bool(tt)
         v["loai_tru_ten"] = ", ".join(a["name"] for a in ds if a.get("name"))
