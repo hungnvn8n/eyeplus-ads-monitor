@@ -1,0 +1,1296 @@
+[
+  {
+    "diem": {
+      "nghe_dung_y": 8,
+      "the_dan_dat": 6,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 3,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 7
+    },
+    "diem_tong": 35,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ mẫu gọng này có giá 650k, Nếu cắt tròng đi kèm em có ưu đãi giảm 20% giá gọng còn 520k, mình đang có nhu cầu sử dụng kính 0 độ hay kính có độ để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hay": "Trả lời thẳng câu khách hỏi về giá, gắn thêm ưu đãi khi cắt tròng và kết bằng một câu hỏi mở về nhu cầu — vừa đúng ý khách vừa mở đường cho lượt trao đổi tiếp theo."
+      },
+      {
+        "trich_dan": "mình ở khu vực nào em gửi địa chỉ cơ sở gần nhất",
+        "vi_sao_hay": "Chủ động thu hẹp thông tin thay vì để khách tự mò trong danh sách cơ sở, đây là bước đệm hợp lý để tiến tới hẹn khách ghé cửa hàng."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_chot",
+        "trich_dan": "mình ở khu vực nào em gửi địa chỉ cơ sở gần nhất",
+        "vi_sao_hong": "Đây đã là lượt trao đổi thứ 2-3, khách hỏi địa chỉ tức là đang có ý định tới cửa hàng — thời điểm vàng để xin số điện thoại hoặc hẹn lịch, nhưng tư vấn viên dừng lại ở câu hỏi khu vực mà không chốt gì cả.",
+        "nen_noi": "Dạ mình đang ở khu vực nào để em gửi địa chỉ cơ sở gần nhất ạ. Mình để lại giúp em số điện thoại, em gửi vị trí kèm giữ ưu đãi giảm 20% giá gọng cho mình, khi mình ghé em đo mắt miễn phí luôn ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Web : https://kinhmateyeplus.com/he-thong-cua-hang/",
+        "vi_sao_hong": "Đẩy khách ra khỏi khung chat sang website để tự tra cứu, dễ làm khách rời đi và mất mạch hội thoại thay vì tư vấn viên giữ khách lại trong Messenger.",
+        "nen_noi": "Dạ Eye Plus có nhiều cơ sở ạ, mình cho em xin khu vực mình đang ở, em gửi ngay địa chỉ và giờ mở cửa của cơ sở gần mình nhất nhé ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Dc shop o duong nào a",
+        "vi_sao_hong": "Khách bỏ qua câu hỏi về độ kính của tư vấn viên và chuyển sang hỏi địa chỉ — tín hiệu khách muốn tới nơi, nhưng tư vấn viên không bám lại nhu cầu kính có độ/0 độ để gợi ý đo mắt miễn phí tại cửa hàng.",
+        "nen_noi": "Dạ cơ sở gần mình em gửi ngay đây ạ. Mình ghé thì em đo mắt miễn phí rồi tư vấn gọng hợp khuôn mặt luôn, mình tiện buổi sáng hay buổi chiều để em sắp lịch ạ?",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Em là Ngọc - nhân viên tư vấn , em xin phép được hỗ trợ mình nhé ạ ❤️",
+        "vi_sao_hong": "Lỗi trình bày: dấu cách trước dấu phẩy, chữ đầu câu sau đó không viết hoa (\"dạ mẫu gọng này...\"), đọc hơi cẩu thả so với chuẩn thương hiệu.",
+        "nen_noi": "Em chào chị, em là Ngọc - nhân viên tư vấn của Eye Plus, em xin phép hỗ trợ mình ạ ❤️",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Dc shop o duong nào a\" — khách tự hỏi địa chỉ là tín hiệu mua rõ ràng nhất trong cả hội thoại; đây chính là lúc phải xin số điện thoại hoặc hẹn giờ ghé, nhưng tư vấn viên chỉ gửi link web nên hội thoại dừng ở trạng thái lơ lửng.",
+    "ghi_chu": "Hội thoại ngắn, khách chỉ nhắn 3 tin (1 ảnh, 1 hỏi giá, 1 hỏi địa chỉ) và chưa có tình huống chê đắt hay từ chối nên trục xu_ly_tu_choi được chấm ở mức trung bình do thiếu dữ liệu quan sát. Khách vẫn đang quan tâm, chưa rời đi — tư vấn viên nên nhắn follow-up ngay để xin khu vực kèm số điện thoại và đặt lịch đo mắt miễn phí.",
+    "conv_id": "1416611528598331_27915852944758327",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-28T09:24:18+00:00",
+    "_tokens": {
+      "vao": 761,
+      "doc_cache": 2314,
+      "ra": 2322
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 2,
+      "the_dan_dat": 3,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 4,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 5
+    },
+    "diem_tong": 25,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Chào chị , em nhận thông tin rồi ạ, em đang nhận tin bên zalo nha",
+        "vi_sao_hay": "Có xưng hô đúng chuẩn (xưng 'em', gọi khách 'chị') và có nỗ lực chuyển khách sang kênh Zalo để tiếp tục trao đổi — ít nhất giữ được mạch liên lạc, nên khách mới phản hồi '👌'."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Thì chị muốn đổi gọng kính thì có đổi được không?",
+        "vi_sao_hong": "Khách hỏi một câu rất rõ ràng về chính sách đổi gọng nhưng tư vấn viên không hề trả lời có/không, không hỏi khách mua ngày nào, cơ sở nào, gọng còn nguyên tem không. Khách bị bỏ lửng đúng câu hỏi quan trọng nhất.",
+        "nen_noi": "Dạ chị ơi, kính mua bên em vẫn đổi gọng được trong thời gian bảo hành nếu gọng còn nguyên vẹn ạ. Chị cho em xin hoá đơn hoặc ngày chị mua và cơ sở chị mua để em kiểm tra giúp chị ngay nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "em đang nhận tin bên zalo nha",
+        "vi_sao_hong": "Nói 'đang nhận tin bên zalo' nhưng không xin số điện thoại, không xác nhận số Zalo của khách, cũng không hẹn khách ra cửa hàng. Nếu khách không chủ động nhắn Zalo thì hội thoại này mất trắng, không có đầu mối liên hệ nào.",
+        "nen_noi": "Dạ để em hỗ trợ chị nhanh nhất, chị cho em xin số điện thoại (cũng là số Zalo) để em kiểm tra đơn hàng và báo lại chị trong hôm nay ạ. Hoặc chị ghé cơ sở gần nhất, em đổi gọng trực tiếp cho chị luôn nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Chào chị , em nhận thông tin rồi ạ",
+        "vi_sao_hong": "Câu trả lời duy nhất của tư vấn viên là một câu báo nhận tin, không đặt bất kỳ bước tiếp theo nào cho khách (không hỏi thông tin đơn, không mời ghé cửa hàng, không hẹn giờ phản hồi). Khách đang ở trạng thái sẵn sàng nhất nhưng bị để nguội.",
+        "nen_noi": "Chị cho em xin tên cơ sở chị đã mua và ngày mua giúp em ạ. Nếu tiện, chiều nay chị ghé cửa hàng, em kiểm tra gọng và đổi ngay cho chị trong 15 phút thôi ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Chào 小愛! em giúp gì được chị ạ 😊",
+        "vi_sao_hong": "Câu chào tự động chèn thẳng tên hiển thị Facebook dạng chữ Hán '小愛' trong khi tên khách là Scarlett Nguyen, gây cảm giác máy móc và thiếu chuyên nghiệp ngay câu mở đầu.",
+        "nen_noi": "Dạ em chào chị ạ, em là tư vấn viên Eye Plus, em hỗ trợ gì được cho mình ạ 😊",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Chào chị , em nhận thông tin rồi ạ, em đang nhận tin bên zalo nha",
+        "vi_sao_hong": "Lỗi đặt dấu phẩy ('chị ,'), viết 'zalo' không hoa, và câu 'em đang nhận tin bên zalo' tối nghĩa — khách không biết phải chủ động nhắn Zalo hay chờ tư vấn viên liên hệ.",
+        "nen_noi": "Dạ chị, em đã nhận thông tin rồi ạ. Em xin phép hỗ trợ chị qua Zalo cho tiện gửi hình nha, chị cho em xin số Zalo của mình ạ.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Thì chị muốn đổi gọng kính thì có đổi được không?\" — đây là câu khách nêu nhu cầu cụ thể và rõ ràng nhất; việc tư vấn viên né câu hỏi này để đẩy sang Zalo thay vì trả lời rồi mới xin số/hẹn lịch là chỗ quyết định hội thoại không chốt được gì.",
+    "ghi_chu": "Hội thoại rất ngắn, tư vấn viên chỉ nói đúng một lượt nên nhiều trục thiếu dữ liệu. Trục xu_ly_tu_choi cho mức trung tính 5 vì khách hoàn toàn không từ chối hay chần chừ — ngược lại khách là khách đã mua hàng, đang chủ động quay lại, tức là tình huống dễ chốt nhất nhưng vẫn không có số điện thoại hay lịch hẹn nào được ghi nhận trên Messenger. Kết quả xếp 'khach_con_quan_tam' vì khách phản hồi '👌' nhưng không có bằng chứng khách đã chuyển sang Zalo. Khuyến nghị đào tạo: với khách hậu mãi, luôn trả lời chính sách trước, rồi mới xin số điện thoại hoặc hẹn khách ghé cơ sở gần nhất.",
+    "conv_id": "1416611528598331_26157362430583085",
+    "co_sdt_that": 0,
+    "tin_khach": 4,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca tối 18-23h",
+    "bat_dau": "2026-10-22T13:59:44+00:00",
+    "_tokens": {
+      "vao": 280,
+      "doc_cache": 2314,
+      "ra": 2616
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 6,
+      "the_dan_dat": 5,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 4,
+      "ngon_tu": 4,
+      "loi_ky_thuat": 3
+    },
+    "diem_tong": 27,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Anh thích mẫu nào em báo giá ạ",
+        "vi_sao_hay": "Sau khi gửi ảnh có đặt ngay một câu hỏi mở để khách chọn, giúp hội thoại không đứng lại — khách đã phản hồi 'Này ạ'."
+      },
+      {
+        "trich_dan": "Tròng mắt chất liệu polycarbonate, chống tia UV400 và hạn chế chói lóa ạ",
+        "vi_sao_hay": "Bổ sung giá trị sản phẩm chứ không chỉ đọc giá, giúp khách thấy lý do đáng tiền."
+      },
+      {
+        "trich_dan": "Mình muốn mua online hay qua cửa hàng ạ",
+        "vi_sao_hay": "Câu hỏi hai lựa chọn, đúng kỹ thuật dẫn khách sang bước tiếp theo thay vì chờ khách tự quyết."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Mẫu kính râm này giá 550k . Đang được giảm 20% còn 4400k",
+        "vi_sao_hong": "Báo sai giá sau giảm (4400k thay vì 440k) ngay ở câu quan trọng nhất, khiến khách dễ hiểu nhầm là đắt gấp 10 lần và mất niềm tin vào độ chính xác của tư vấn.",
+        "nen_noi": "Dạ mẫu này giá gốc 550k, đang giảm 20% còn 440k ạ. Em giữ ưu đãi này cho mình trong hôm nay nhé.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Hôm qua em tư vấn có điều gì mình còn thắc mắc không ạ 🥹",
+        "vi_sao_hong": "Câu tự động dán sai ngữ cảnh: khách vừa mở lời hỏi mẫu kính râm mới, không phải khách đã được tư vấn hôm qua, gây cảm giác máy móc.",
+        "nen_noi": "Dạ em chào anh, em gửi anh vài mẫu kính râm đang bán chạy bên em ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Anh qua cửa hàng đúng k ạ",
+        "vi_sao_hong": "Khách đã nói rõ 'Tròng râm gửi a luôn' — tức có ý muốn nhận hàng/ship, nhưng tư vấn viên lại hỏi ngược lại qua cửa hàng, không xác nhận đúng ý khách vừa nói.",
+        "nen_noi": "Dạ em hiểu là anh muốn lấy tròng râm luôn ạ. Anh cho em xin số điện thoại và địa chỉ để em lên đơn, hoặc nếu tiện anh ghé cửa hàng em đo mắt miễn phí rồi lắp ngay trong ngày ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "Anh qua cửa hàng đúng k ạ",
+        "vi_sao_hong": "Cả hội thoại không một lần xin số điện thoại, không gửi địa chỉ cơ sở, không đề xuất khung giờ — khách đang ở trạng thái sẵn sàng mua mà vẫn bị bỏ lửng.",
+        "nen_noi": "Dạ anh cho em xin số điện thoại để em giữ mẫu này và báo anh khi hàng sẵn ạ. Anh dự định ghé cơ sở nào để em gửi địa chỉ và giờ mở cửa ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Anh qua cửa hàng đúng k ạ",
+        "vi_sao_hong": "Viết tắt 'k', thiếu dấu câu, câu cụt gây cảm giác thiếu chỉn chu; câu báo giá cũng sai khoảng trắng và thiếu dấu chấm ('550k . Đang').",
+        "nen_noi": "Dạ anh ghé cửa hàng giúp em được không ạ? Em gửi anh địa chỉ cơ sở gần nhất nhé.",
+        "muc_do": "nhe"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "440k nha anh",
+        "vi_sao_hong": "Sửa giá xong là dừng, không tận dụng thời điểm khách đang quan tâm để chốt số điện thoại hay mời ghé đo mắt miễn phí.",
+        "nen_noi": "Dạ em xin lỗi, giá đúng là 440k ạ. Mình để lại số điện thoại em giữ ưu đãi và hẹn giờ anh ghé thử kính nhé.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Tròng râm gửi a luôn\" — đây là lúc khách tự mở lời muốn chốt, chỉ cần xin số điện thoại và địa chỉ là xong, nhưng tư vấn viên lại hỏi 'Anh qua cửa hàng đúng k ạ' nên hội thoại tụt về trạng thái lửng.",
+    "ghi_chu": "Hội thoại ngắn, khách thiện chí cao và chủ động từ đầu đến cuối, gần như không có từ chối nào nên trục xử lý từ chối chấm ở mức trung tính. Vấn đề lớn nhất là lỗi báo sai giá 4400k và việc bỏ lỡ tín hiệu mua rõ ràng ở lượt cuối mà không xin số điện thoại. Cần nhắc tư vấn viên: mỗi khi khách có tín hiệu 'gửi luôn', 'lấy mẫu này' thì phản xạ tiếp theo bắt buộc là xin số điện thoại hoặc hẹn giờ ghé cửa hàng.",
+    "conv_id": "1416611528598331_28279294301702997",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-08T04:01:06+00:00",
+    "_tokens": {
+      "vao": 407,
+      "doc_cache": 2314,
+      "ra": 2597
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 3,
+      "the_dan_dat": 3,
+      "xu_ly_tu_choi": 4,
+      "chot_buoc_tiep": 1,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 5
+    },
+    "diem_tong": 22,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Em chào anh, em là Thu, nhân viên tư vấn , em xin phép được hỗ trợ mình trực tiếp nha ạ ❤️",
+        "vi_sao_hay": "Mở đầu đúng chuẩn: giới thiệu tên, xưng hô 'em - mình/anh' đúng giọng Eye Plus, tạo cảm giác có người thật đang hỗ trợ chứ không phải bot."
+      },
+      {
+        "trich_dan": "[hình ảnh/đính kèm] dạ dạng như này đúng không ạ",
+        "vi_sao_hay": "Có phản xạ dùng hình ảnh để xác nhận nhu cầu thay vì mô tả dài dòng — hướng đi đúng, chỉ tiếc là hiểu sai nội dung khách hỏi."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "phải dáng gọng 2in1 như ảnh em gửi không ạ",
+        "vi_sao_hong": "Khách đã nói rất rõ 'Dạng phần trên 0 độ phần dưới có độ mà loại râm' — tức khách đang hỏi TRÒNG hai tròng (bifocal/đa tròng) bản đổi màu/râm, không phải GỌNG 2in1 có lắp thêm miếng râm. Tư vấn viên vẫn bám vào gọng, khiến khách phải giải thích lại lần thứ ba.",
+        "nen_noi": "Dạ em hiểu ý anh rồi ạ, anh đang cần tròng hai tròng — phần trên không độ để nhìn xa, phần dưới có độ để nhìn gần, và tròng ở dạng râm/đổi màu phải không ạ. Loại này bên em có, anh cho em xin độ hiện tại của mình để em báo đúng loại tròng nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Chỉ 1 kính mà chia ra 2 phần",
+        "vi_sao_hong": "Đây là lần thứ ba khách diễn đạt lại cùng một nhu cầu. Khách phải tự làm việc giải thích thay tư vấn viên là dấu hiệu hội thoại đang mất kiểm soát, rất dễ khiến khách nản và bỏ đi.",
+        "nen_noi": "Dạ vâng, một mắt kính chia hai vùng nhìn đúng rồi ạ — bên em gọi là tròng đa tròng/hai tròng, có bản đổi màu ra nắng thành râm luôn ạ. Anh cho em xin số điện thoại, em gửi anh bảng mẫu và báo giá theo độ của mình nhé.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "dạ anh tham khảo thích mẫu nào gửi ảnh em nha",
+        "vi_sao_hong": "Đã qua 3 lượt trao đổi mà không hề xin số điện thoại cũng không mời khách tới cửa hàng. Câu kết đẩy toàn bộ việc chủ động sang phía khách, hội thoại treo lơ lửng và nhiều khả năng tắt luôn.",
+        "nen_noi": "Dạ loại này cần biết độ của anh mới báo giá chính xác được, bên em đo mắt miễn phí ở tất cả cơ sở ạ. Anh cho em xin số điện thoại để em giữ lịch, anh qua cửa hàng gần nhất là em đo và cho anh thử mẫu luôn nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "[hình ảnh/đính kèm] dạ anh tham khảo thích mẫu nào gửi ảnh em nha",
+        "vi_sao_hong": "Gửi ảnh rồi để khách tự chọn, không đặt câu hỏi dẫn dắt (độ mấy, đang dùng kính gì, ở gần cơ sở nào). Khách không có việc gì để làm tiếp ngoài im lặng.",
+        "nen_noi": "Dạ em gửi anh vài mẫu tham khảo ạ. Anh đang đeo kính độ bao nhiêu và hay ở khu vực nào để em tư vấn mẫu phù hợp và chỉ anh cơ sở gần nhất ạ?",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "phải dáng gọng 2in1 như ảnh em gửi không ạ",
+        "vi_sao_hong": "Câu hỏi cộc, thiếu chữ 'dạ' mở đầu và thiếu dấu câu, đọc ra hơi gắt so với giọng tư vấn Eye Plus; đồng thời dùng thuật ngữ '2in1' mà khách không hiểu.",
+        "nen_noi": "Dạ anh cho em hỏi thêm, ý mình là một mắt kính chia hai vùng nhìn hay là gọng kính có kèm miếng râm lắp ngoài ạ?",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Dạng phần trên 0 độ phần dưới có độ mà loại râm\" — đây là lúc khách mô tả nhu cầu rõ nhất và cũng là lúc quyết định: nếu tư vấn viên nhận ra đó là tròng hai tròng bản râm rồi chuyển sang hỏi độ và xin số điện thoại thì gần như chắc chắn lấy được lead; thay vào đó lại quay về hỏi gọng 2in1 nên hội thoại trượt và tắt dần.",
+    "ghi_chu": "Hội thoại ngắn, khách chỉ nhắn 3 tin nhưng cả 3 tin đều là nhu cầu thực chất và rất rõ ràng — đây là lead chất lượng tốt bị bỏ lỡ. Vấn đề cốt lõi không phải thái độ (thái độ lịch sự, phản hồi nhanh) mà là hiểu sai nhu cầu ngay từ đầu rồi bám theo hướng sai suốt hội thoại, cộng với việc không hề có động tác chốt. Khách chưa nói lời từ chối nào nên vẫn còn cơ hội nhắn lại: nên chủ động follow-up ngay, nhận diện đúng sản phẩm là tròng hai tròng/đa tròng bản đổi màu, và xin số điện thoại kèm lời mời đo mắt miễn phí.",
+    "conv_id": "1416611528598331_28067145696291785",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "Thu",
+    "ca": "Ca tối 18-23h",
+    "bat_dau": "2026-11-01T13:35:05+00:00",
+    "_tokens": {
+      "vao": 680,
+      "doc_cache": 2314,
+      "ra": 2741
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 4,
+      "the_dan_dat": 7,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 7,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 3
+    },
+    "diem_tong": 32,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ vâng anh có gọng rồi không lấy gọng tặng em tặng anh voucher 50k vào tròng kính ạ",
+        "vi_sao_hay": "Khách nói đã có gọng nên ưu đãi tặng gọng vô nghĩa — tư vấn viên chuyển đổi quyền lợi sang voucher tiền mặt vào tròng, giữ được giá trị ưu đãi cho đúng nhu cầu khách."
+      },
+      {
+        "trich_dan": "Em có cơ sở gần địa chỉ của mình, em làm việc từ 8h30 đến 22h kể cả chủ nhật ngày lễ, mình bớt chút thời gian ghé qua em nha ạ",
+        "vi_sao_hay": "Sau khi biết khách ở Q7 đã đưa ngay địa chỉ cơ sở gần, kèm khung giờ rộng để khách không có cớ từ chối vì bận."
+      },
+      {
+        "trich_dan": "dạ mình cho em xin SĐT em lưu voucher nha, số lượng bên em còn có hạn, không gọi làm phiền mình đâu ạ",
+        "vi_sao_hay": "Xin số có lý do rõ (lưu voucher), có yếu tố khan hiếm và gỡ trước nỗi lo bị gọi làm phiền — đúng cách chốt bước tiếp."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "anh đang quan tâm đến sản phẩm gọng kính hay tròng kính hay kính râm để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hong": "Khách đã nói rõ ngay câu đầu \"Mình hỏi giá tròng kính cận đổi màu\" nhưng vẫn hỏi lại, khiến khách phải lặp lại nguyên văn câu hỏi lần hai.",
+        "nen_noi": "Dạ em nhận thông tin anh cần tròng cận đổi màu ạ. Em gửi anh bảng giá tròng đổi màu theo chiết suất ngay đây nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "🔥 COMBO 599K VỪA CÓ TRÒNG ÁNH SÁNG XANH, VỪA ĐƯỢC TẶNG GỌNG KÍNH!",
+        "vi_sao_hong": "Dán câu mẫu dài về tròng ánh sáng xanh trong khi khách hỏi tròng đổi màu — sai sản phẩm, lại là khối chữ dài khó đọc và còn bị cắt ngang giữa chừng.",
+        "nen_noi": "Dạ tròng đổi màu bên em có các mức theo chiết suất, em gửi anh bảng giá cụ thể để mình dễ so sánh nha ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Anh đã có thông tin số độ cụ thể chưa hay cần đo lại để em hỗ trợ anh ạ",
+        "vi_sao_hong": "Câu này được gửi lặp lại nguyên văn hai lần, và câu \"anh ở khu vực nào ạ\" cũng lặp hai lần; cuối hội thoại còn hỏi \"mình ở khu vực nào vậy ạ\" dù khách đã trả lời \"Mình q7\" — gây cảm giác máy móc, không đọc tin khách.",
+        "nen_noi": "Dạ anh cho em xin số độ cận hiện tại, còn nếu chưa rõ thì qua cơ sở Q7 em đo miễn phí cho mình nha ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Cắt cần 2 kính thì có dc giảm giá ko",
+        "vi_sao_hong": "Khách hỏi thẳng về ưu đãi khi cắt 2 cặp tròng nhưng tư vấn viên trả lời sang chuyện mang gọng qua lắp, bỏ hẳn câu hỏi giá — đây là tín hiệu mua rất mạnh bị bỏ lỡ.",
+        "nen_noi": "Dạ anh cắt 2 cặp tròng thì em xin ưu đãi thêm cho mình ạ, anh cho em xin số độ hoặc ghé cơ sở để em báo mức giá chính xác nhất nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "v thôi; mình cần mua tròng kính; gọng mình có sẵn r",
+        "vi_sao_hong": "Khách tỏ ý hụt hẫng vì ưu đãi 300k không áp dụng cho tròng; tư vấn viên xin số ngay mà không xử lý cảm xúc hay bù lại bằng quyền lợi cho tròng, nên lời xin số dễ bị bỏ qua.",
+        "nen_noi": "Dạ ưu đãi đó dành cho gọng nên chưa hợp với mình ạ. Bù lại anh cắt tròng bên em được voucher 50K, em giữ giúp anh — anh cho em xin số điện thoại để em lưu và hẹn giờ anh ghé Nguyễn Thị Thập nha ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "dạ anh có gọng rồi anh mang qua bên em, kĩ thuật sẽ đo cắt mài và lắp tròng snag gọng cho anh ạ",
+        "vi_sao_hong": "Sai chính tả (\"snag\" thay vì \"sang\"), nhiều câu không viết hoa đầu dòng, làm giảm sự chỉn chu của thương hiệu.",
+        "nen_noi": "Dạ anh có gọng sẵn thì mang qua, kỹ thuật bên em sẽ đo mắt, mài và lắp tròng vào gọng cho anh ngay ạ.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Cắt cần 2 kính thì có dc giảm giá ko\" — đây là lúc khách bộc lộ nhu cầu mua rõ nhất (2 cặp tròng), nếu trả lời trúng kèm chốt lịch thì gần như chắc có số; nhưng câu hỏi bị bỏ qua nên cuộc trò chuyện trôi về hỏi ưu đãi lòng vòng và kết thúc treo.",
+    "ghi_chu": "Hội thoại có nhiều tín hiệu mua mạnh (biết nhu cầu, có gọng sẵn, cần 2 cặp tròng, ở Q7) nhưng tư vấn viên dùng nhiều câu mẫu lặp và bỏ sót câu hỏi trực tiếp của khách. Khách chưa để lại số điện thoại ở lượt cuối nên xếp ở mức còn quan tâm; nên nhắn lại trong ngày, trả lời đúng câu hỏi giảm giá khi cắt 2 cặp tròng và đề xuất khung giờ cụ thể để khách ghé cơ sở Nguyễn Thị Thập.",
+    "conv_id": "1416611528598331_27833091913033231",
+    "co_sdt_that": 0,
+    "tin_khach": 12,
+    "nhan_vien": "Thu",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-02T07:00:04+00:00",
+    "_tokens": {
+      "vao": 1699,
+      "doc_cache": 2314,
+      "ra": 3178
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 5,
+      "the_dan_dat": 6,
+      "xu_ly_tu_choi": 4,
+      "chot_buoc_tiep": 7,
+      "ngon_tu": 5,
+      "loi_ky_thuat": 3
+    },
+    "diem_tong": 50,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Chào anh, mẫu này giá 550k đang sale còn 275k",
+        "vi_sao_hay": "Trả lời giá nhanh, rõ, có nêu luôn mức ưu đãi nên khách nắm được ngay và hỏi tiếp — đúng nhịp ở lượt trao đổi đầu."
+      },
+      {
+        "trich_dan": "Mình cho em xin địa chỉ nhận hàng ( địa chỉ cũ cụ thể trước khi sát nhập ) + SĐT để em lên đơn nha",
+        "vi_sao_hay": "Chủ động chốt bước tiếp và xin số điện thoại đúng thời điểm (sau 3 lượt trao đổi, khi khách đã xác nhận giá và hỏi ship) — đây là hành động đúng mục tiêu hội thoại."
+      },
+      {
+        "trich_dan": "dạ em gửi anh size kính nha",
+        "vi_sao_hay": "Phản hồi đúng cái khách hỏi về kích thước, có gửi kèm hình thông số thay vì trả lời chung chung."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Eye Plus xin chào Bên em đang có ưu đãi mua tròng từ 599k trở lên, tặng gọng kính trong bộ sưu tập New Day đó ạ Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn",
+        "vi_sao_hong": "Dán nhầm câu mẫu chào khách mới vào đúng lúc khách đang hỏi size để quyết định mua gọng. Khách bị kéo ngược về đầu phễu, mất hẳn đà chốt đơn, lại còn chào 'Eye Plus xin chào' với người đã chat cả buổi.",
+        "nen_noi": "Dạ size này vừa với khuôn mặt trung bình anh nhé. Anh cho em xin địa chỉ và số điện thoại, em lên đơn gửi về Long Thành ngay trong hôm nay ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "ship về long thành đồng nai là bao nhiêu shop",
+        "vi_sao_hong": "Khách hỏi phí ship rất cụ thể nhưng tư vấn viên không trả lời một chữ nào về phí ship, chỉ hỏi lại 'Anh chỉ mua gọng đúng không ạ'. Câu hỏi về tiền mà bị lờ đi sẽ làm khách nghi ngại.",
+        "nen_noi": "Dạ ship về Long Thành, Đồng Nai phí 25k anh nhé, hoặc bên em freeship nếu đơn từ 300k. Anh lấy riêng gọng hay làm thêm tròng luôn để em báo tổng ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Chào Lý! em giúp gì được chị ạ 😊",
+        "vi_sao_hong": "Mở đầu gọi 'chị', ngay sau đó lại xưng 'anh' suốt phần còn lại. Xưng hô lẫn lộn khiến khách cảm giác bên shop không chú ý tới mình.",
+        "nen_noi": "Dạ Eye Plus chào mình ạ, em hỗ trợ mình thông tin gì ạ? Mình cho em xin xưng hô anh hay chị để em tiện tư vấn nha.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "dạ đúng rồi ạ",
+        "vi_sao_hong": "Xác nhận giá xong rồi dừng, không gợi mở thêm gì (ưu đãi, tròng kính, đo mắt miễn phí). Khách phải tự nghĩ ra câu hỏi tiếp theo, hội thoại trôi theo ý khách.",
+        "nen_noi": "Dạ đúng rồi ạ, gọng này còn 275k thôi. Nếu mình làm thêm tròng thì bên em đo mắt miễn phí tại cửa hàng, hoặc anh có sẵn số độ thì đọc em báo giá trọn bộ luôn ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "dạ em gửi anh size kính nha",
+        "vi_sao_hong": "Đây là lượt cuối có nội dung thật, khách chỉ còn vướng mỗi kích thước — nhưng tư vấn viên không nhắc lại việc xin địa chỉ/SĐT để lên đơn, để hội thoại treo rồi bị câu mẫu đè lên.",
+        "nen_noi": "Dạ size kính như hình anh nhé. Nếu ổn, anh nhắn em địa chỉ và số điện thoại, em lên đơn và gửi hàng cho anh ngay ạ.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Eye Plus xin chào Bên em đang có ưu đãi mua tròng từ 599k trở lên, tặng gọng kính trong bộ sưu tập New Day đó ạ Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn\" — khách đã gần chốt (chỉ còn hỏi size), câu mẫu dán sai chỗ này kéo hội thoại về vạch xuất phát và làm mất cơ hội lấy địa chỉ, số điện thoại.",
+    "ghi_chu": "Điểm tổng tính theo thang 100 (trung bình 6 trục × 10). Khách thực sự có nhu cầu mua, chủ động hỏi giá, phí ship và size — tức là đã rất gần đơn hàng. Tư vấn viên nắm sản phẩm và có xin SĐT đúng thời điểm, nhưng hai lỗi làm hỏng cuộc: bỏ qua câu hỏi phí ship về Long Thành và dán nhầm câu mẫu chào khách mới ở cuối. Khuyến nghị: tắt/kiểm soát câu trả lời tự động khi tư vấn viên đang trực tiếp chat, và quy định bắt buộc trả lời phí ship ngay khi khách hỏi. Khách vẫn còn quan tâm, nên nhắn lại ngay: xin lỗi vì nhầm, báo phí ship rõ ràng và xin địa chỉ + số điện thoại.",
+    "conv_id": "1416611528598331_27426279213693235",
+    "co_sdt_that": 0,
+    "tin_khach": 7,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca tối 18-23h",
+    "bat_dau": "2026-10-23T13:32:13+00:00",
+    "_tokens": {
+      "vao": 799,
+      "doc_cache": 2314,
+      "ra": 2913
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 5,
+      "the_dan_dat": 3,
+      "xu_ly_tu_choi": 4,
+      "chot_buoc_tiep": 2,
+      "ngon_tu": 4,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 22,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Tròng đổi màu shop có nhiều loại, giá từ 480k trở lên . Chị có cận hay loạn viễn gì không ạ.Nếu có chị cho em xin số độ cụ thể shop tư vấn nha",
+        "vi_sao_hay": "Trả lời đúng câu khách hỏi về tròng đổi màu, đưa mức giá khởi điểm hợp lý và chủ động hỏi ngược số độ — đây là lượt duy nhất tư vấn viên có ý đồ dẫn dắt."
+      },
+      {
+        "trich_dan": "Em gửi mình Chương trình THU CŨ ĐỔI MỚI tháng 11, mình mang gọng kính cũ qua cửa hàng giúp em nha và khi chọn gọng kính trong bộ sưu tập Smart Look được giảm trực tiếp 300K khi mua gọng kính thuộc BST Smart Look.",
+        "vi_sao_hay": "Giải thích đúng trọng tâm chương trình khách hỏi và có nhắc khách mang gọng cũ qua cửa hàng — mầm mống của lời mời tới store."
+      },
+      {
+        "trich_dan": "chị thích mẫu nào ạ",
+        "vi_sao_hay": "Câu hỏi ngắn, ép khách phản hồi thay vì để khách im lặng sau khi xem ảnh."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Mình muốn tham khảo thêm các mẫu tròng kính đổi màu.",
+        "vi_sao_hong": "Khách phải nhắc lại nguyên văn yêu cầu này 2 lần vì lần đầu tư vấn viên chỉ gửi ảnh BST gọng Smart Look rồi nói 'em, gửi ạ', bỏ qua hẳn phần tròng đổi màu khách đang quan tâm nhất.",
+        "nen_noi": "Dạ em gửi mình BST Smart Look ạ. Còn phần tròng đổi màu mình hỏi, em gửi ngay bảng mẫu và giá theo từng loại bên dưới để mình tiện so sánh nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "em gửi bảng giá tròng nha",
+        "vi_sao_hong": "Đây là tin cuối cùng của hội thoại. Khách đã trao đổi 8 lượt, quan tâm rõ ràng tới tròng đổi màu và thu cũ đổi mới, nhưng tư vấn viên kết thúc bằng việc gửi bảng giá rồi dừng, không xin số điện thoại cũng không hẹn khách tới cửa hàng.",
+        "nen_noi": "Dạ tròng đổi màu có nhiều mức tùy số độ nên em xin số điện thoại của mình để em gửi báo giá chính xác và giữ ưu đãi 300K giúp mình nha. Hoặc mình cho em biết đang ở khu vực nào, em đặt lịch đo mắt miễn phí tại cửa hàng gần nhất ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "dạ em gửi 1 số mẫu tặng nha",
+        "vi_sao_hong": "Suốt hội thoại tư vấn viên chỉ gửi ảnh theo yêu cầu khách, hoàn toàn thụ động chờ khách hỏi tiếp, không lần nào đặt ra bước tiếp theo cho khách.",
+        "nen_noi": "Dạ em gửi mình một số mẫu gọng được tặng ạ. Mình thích phom tròn hay vuông để em lọc đúng mẫu hợp khuôn mặt, và em giữ sẵn tại cửa hàng cho mình thử nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "mat_khach_khi_chan_chu",
+        "trich_dan": "Mình muốn tham khảo thêm các mẫu tròng kính đổi màu.",
+        "vi_sao_hong": "Câu 'muốn tham khảo thêm' là tín hiệu khách đang chần chừ, cần người chốt giúp. Tư vấn viên chỉ gửi thêm ảnh và bảng giá, không hỏi nhu cầu sử dụng hay mời khách ra cửa hàng trải nghiệm thử tròng đổi màu ngoài nắng.",
+        "nen_noi": "Dạ tròng đổi màu phải nhìn thực tế mới thấy rõ độ đổi màu ngoài nắng ạ. Mình ghé cửa hàng em cho thử trực tiếp và đo mắt miễn phí, mình tiện buổi sáng hay chiều để em sắp lịch ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Chào anh, Hiện tại bên em đang tặng Gọng kính trong bộ sưu tập khi cắt tròng từ 599k Mình muốn làm tròng kính có độ hay ko độ thời trang . Em xin thông tin gửi chi tiết mẫu kèm giá và ưu đãi ạ",
+        "vi_sao_hong": "Khách tên Bảo Ngân nhưng gọi 'anh', sau đó lại đổi sang 'chị' ở các tin sau; câu dài, thiếu dấu câu, viết tắt 'ko', chữ hoa giữa câu khiến khó đọc.",
+        "nen_noi": "Dạ chào chị Bảo Ngân, hiện bên em đang tặng gọng kính thuộc bộ sưu tập khi chị cắt tròng từ 599K ạ. Chị đang muốn làm tròng có độ hay tròng không độ thời trang để em gửi đúng mẫu kèm giá và ưu đãi nha.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "dạ chioj",
+        "vi_sao_hong": "Tin nhắn lỗi gõ, không mang thông tin nào, làm hội thoại rời rạc và kém chuyên nghiệp.",
+        "nen_noi": "Dạ đúng rồi chị ạ, chương trình thu cũ đổi mới đang trợ giá 300K cho mình.",
+        "muc_do": "nhe"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Thu cũ đổi mới là s shop",
+        "vi_sao_hong": "Khách hỏi chương trình thu cũ đổi mới nhưng tư vấn viên bỏ qua, chỉ trả lời câu hỏi sau về tròng đổi màu; mãi tới khi khách hỏi lại lần hai mới được giải thích.",
+        "nen_noi": "Dạ thu cũ đổi mới là mình mang gọng kính cũ qua cửa hàng, bên em trợ giá 300K khi mình chọn gọng thuộc BST Smart Look ạ. Em gửi chị chi tiết ngay đây nha.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Mình muốn tham khảo thêm các mẫu tròng kính đổi màu.\" — khách phải nhắc lại nguyên văn câu này lần thứ hai, đây là lúc tư vấn viên lẽ ra phải nhận ra khách đang rất quan tâm tròng đổi màu và chuyển ngay sang xin số điện thoại hoặc mời ra cửa hàng thử trực tiếp, nhưng lại tiếp tục gửi ảnh và bảng giá rồi để hội thoại trôi.",
+    "ghi_chu": "Điểm tổng tính trên thang 60 (6 trục x 10). Hội thoại có 8 lượt khách, tín hiệu mua khá rõ: hỏi giá tròng đổi màu, hỏi thu cũ đổi mới, xin xem BST — nhưng kết thúc ở trạng thái khách còn quan tâm mà tư vấn viên chưa lấy được số điện thoại hay lịch hẹn nào. Vấn đề cốt lõi đúng như mô tả: nắm sản phẩm ổn, trả lời xong là dừng. Cần luyện thói quen sau lượt thứ 2-3 là xin số độ KÈM số điện thoại và đề xuất lịch ghé cửa hàng đo mắt miễn phí. Ngoài ra cần thống nhất xưng hô ngay từ tin đầu (dựa vào tên khách), tránh gọi nhầm anh/chị.",
+    "conv_id": "1416611528598331_24114112254952808",
+    "co_sdt_that": 1,
+    "tin_khach": 8,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-10T04:54:26+00:00",
+    "_tokens": {
+      "vao": 1562,
+      "doc_cache": 2314,
+      "ra": 3480
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 6,
+      "the_dan_dat": 2,
+      "xu_ly_tu_choi": 1,
+      "chot_buoc_tiep": 1,
+      "ngon_tu": 4,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 18,
+    "ket_qua": "khach_bo_di",
+    "diem_sang": [
+      {
+        "trich_dan": "Chào anh, anh muốn sang tròng cũ qua gọng mới hay sao ạ",
+        "vi_sao_hay": "Mở đầu bằng câu hỏi làm rõ nhu cầu thay vì đoán, giúp xác định đúng tình huống của khách (gọng mới hay gọng cũ) trước khi báo chính sách."
+      },
+      {
+        "trich_dan": "dạ anh, vì tròng bên ngoài bên em k đảm bảo được chất lượng, nếu cắt có vấn đề gì á anh",
+        "vi_sao_hay": "Có giải thích lý do đằng sau mức phí chứ không chỉ nói suông, đây là hướng xử lý đúng — tiếc là bỏ dở giữa chừng, không đi tiếp tới giải pháp."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "mat_khach_khi_chan_chu",
+        "trich_dan": "dạ đây là quy định bên em rùi nên không thay đổi được, mong anh thông cảm giúp em nha",
+        "vi_sao_hong": "Đây là câu đóng cửa hoàn toàn: viện quy định, không đưa thêm bất kỳ lựa chọn nào cho khách. Khách đang còn thương lượng (\"Lấy phí 2 lít là ok r\") tức là vẫn muốn mua, nhưng câu này chấm dứt cuộc trao đổi và ngay sau đó khách nói \"Tất nhiên là ko đến với nhau đc r\".",
+        "nen_noi": "Dạ mức phí này là quy định chung bên em nên em không tự điều chỉnh được, mong anh thông cảm ạ. Nhưng em có cách này hay hơn cho anh: anh ghé cơ sở gần nhất đo mắt miễn phí, em báo luôn giá tròng bên em theo đúng số độ của anh — nhiều trường hợp lắp trọn bộ bên em còn rẻ hơn mà vẫn được bảo hành đầy đủ. Anh cho em xin số điện thoại để em kiểm tra và báo giá cụ thể giúp anh nhé ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "dạ đây là quy định bên em rùi nên không thay đổi được, mong anh thông cảm giúp em nha",
+        "vi_sao_hong": "Suốt cả hội thoại không một lần xin số điện thoại, không một lần mời khách ghé cửa hàng hay nhắc tới dịch vụ đo mắt miễn phí. Khách đã chủ động nhắn hỏi dịch vụ — đây là khách nóng, bỏ lỡ hoàn toàn.",
+        "nen_noi": "Anh cho em xin số điện thoại, em gửi anh địa chỉ cơ sở gần nhất và giữ lịch đo mắt miễn phí cho anh trong hôm nay ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Lấy phí 2 lít là ok r, làm thế sao có nhiều khách đc",
+        "vi_sao_hong": "Khách vừa đưa ra một mức giá cụ thể mình chấp nhận được — đây là tín hiệu mua rất rõ. Tư vấn viên không hỏi lại tròng của anh loại gì, giá bao nhiêu để tính xem 30% thực tế là bao nhiêu, mà trả lời ngay bằng câu từ chối.",
+        "nen_noi": "Dạ anh cho em hỏi tròng anh đang có là loại nào và giá khoảng bao nhiêu ạ, để em tính ra con số cụ thể cho anh dễ hình dung, chứ 30% nghe thì cao mà tuỳ tròng có khi không nhiều như anh nghĩ đâu ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Em gửi mình thông tin Thương mại điện tử bên em để tham khảo thêm ạ. TIKTOK : https://www.tiktok.com/@kinhmateyeplus Shopee : https://shopee.vn/shop/1560927093 Shopee : https://shopee.vn/shop/1136989695",
+        "vi_sao_hong": "Dán câu mẫu lạc ngữ cảnh. Khách đã nói \"Tất nhiên là ko đến với nhau đc r\" từ hôm trước, nhu cầu là mài lắp kính tại cửa hàng chứ không phải mua online. Gửi link sàn lúc này vừa vô duyên vừa không cứu được gì.",
+        "nen_noi": "Dạ hôm trước em trả lời hơi cứng, anh bỏ qua cho em ạ. Anh cho em xin số điện thoại, em nhờ kỹ thuật bên em xem kỹ tròng của anh rồi báo lại phương án tốt nhất cho anh nhé ạ?",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "dạ nếu tròng bên ngoài thì cơ sở sẽ tính phí 30% giá trị của tròng anh ak",
+        "vi_sao_hong": "Viết tắt và teencode dày đặc trong cả hội thoại: \"ak\", \"k\", \"rùi\", \"á anh\", không viết hoa đầu câu. Với một thông tin nhạy cảm là phí dịch vụ, cách viết này làm câu trả lời thiếu trọng lượng và thiếu chuyên nghiệp.",
+        "nen_noi": "Dạ với tròng khách mang từ ngoài vào, cơ sở bên em có thu phí gia công 30% giá trị tròng anh ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "dạ anh",
+        "vi_sao_hong": "Một câu cụt lủn, không mang thông tin, không mở ra bước tiếp theo nào. Đây là lượt cuối cùng tư vấn viên còn cơ hội kéo khách lại nhưng lại bỏ trống.",
+        "nen_noi": "Dạ anh ơi, em vẫn muốn hỗ trợ anh ạ. Anh ghé cơ sở gần nhất đo mắt miễn phí, em báo giá trọn bộ cho anh so sánh thử, không ưng thì anh không mất gì đâu ạ. Anh đang ở khu vực nào để em gửi địa chỉ gần nhất ạ?",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"dạ đây là quy định bên em rùi nên không thay đổi được, mong anh thông cảm giúp em nha\" — đây là chỗ quyết định thua: khách vừa ra giá thương lượng (còn muốn mua) thì tư vấn viên đóng sập cửa bằng lý do quy định mà không mở ra bất kỳ phương án thay thế nào, nên khách chốt luôn \"Tất nhiên là ko đến với nhau đc r\".",
+    "ghi_chu": "Hội thoại ngắn, 6 tin khách, nhưng là khách có nhu cầu rõ ràng và chủ động — thuộc nhóm khách nóng. Tư vấn viên nắm chính sách tốt, hỏi làm rõ tốt ở đầu, nhưng đúng lỗi điển hình đã nêu: trả lời xong rồi dừng, không dẫn khách sang bước tiếp. Đặc biệt không hề nhắc dịch vụ đo mắt miễn phí và không hề xin số điện thoại trong cả hội thoại. Khi gặp phản đối về giá, tư vấn viên chọn cách bảo vệ quy định thay vì chuyển hướng sang phương án bán trọn bộ tại cửa hàng — vốn là lối ra tự nhiên và có lợi hơn cho cả hai bên. Lượt chăm sóc lại hôm sau cũng hỏng vì chỉ dán câu mẫu link sàn TMĐT, không có lời xin lỗi hay đề nghị cụ thể nào.",
+    "conv_id": "1416611528598331_26757940500550876",
+    "co_sdt_that": 0,
+    "tin_khach": 6,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca tối 18-23h",
+    "bat_dau": "2026-10-21T13:08:09+00:00",
+    "_tokens": {
+      "vao": 824,
+      "doc_cache": 2314,
+      "ra": 3317
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 4,
+      "the_dan_dat": 1,
+      "xu_ly_tu_choi": 1,
+      "chot_buoc_tiep": 0,
+      "ngon_tu": 3,
+      "loi_ky_thuat": 2
+    },
+    "diem_tong": 19,
+    "ket_qua": "khach_bo_di",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ không ạ, em ship rùi anh nha",
+        "vi_sao_hay": "Có trả lời đúng trọng tâm câu hỏi 'Ko ship tới à' của khách và xác nhận đơn đã được gửi đi, giúp khách yên tâm về tình trạng đơn hàng."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Hôm qua em tư vấn có điều gì mình còn thắc mắc không ạ 🥹",
+        "vi_sao_hong": "Tin nhắn tự động gửi cho khách ĐÃ mua hàng, khiến khách bực bội và phản ứng 'Mua rồi còn gì bạn'. Đây là lỗi phân luồng kịch bản tự động, gây rủi ro mất khách cũ — nhóm khách dễ quay lại nhất.",
+        "nen_noi": "Dạ em xin lỗi anh, đơn của anh bên em đã gửi đi rồi mà hệ thống nhắc lại nhầm ạ. Em tắt ngay tin nhắn tự động cho anh, mong anh thông cảm giúp em nha.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "mat_khach_khi_chan_chu",
+        "trich_dan": "Ship rồi thì tắt tính năng nhắn tự động đi bạn",
+        "vi_sao_hong": "Khách đã nói rõ sự khó chịu và dọa 'Ko mình lại mất công chặn' nhưng tư vấn viên không xin lỗi, không xác nhận đã xử lý. Khách rất có khả năng chặn fanpage, mất luôn kênh chăm sóc sau bán.",
+        "nen_noi": "Dạ em xin lỗi anh nhiều ạ, em tắt tin nhắn tự động cho tài khoản của anh ngay bây giờ. Anh đừng chặn page nha, sau này kính có vấn đề gì anh nhắn em hỗ trợ bảo hành miễn phí ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "vâng ah",
+        "vi_sao_hong": "Kết thúc hội thoại bằng hai chữ cụt lủn, không xin lỗi, không xác nhận đã tắt tin nhắn tự động, không tận dụng cơ hội chăm sóc sau bán (hỏi kính đeo có vừa không, mời đến cửa hàng chỉnh gọng miễn phí, xin đánh giá).",
+        "nen_noi": "Dạ em đã tắt tin nhắn tự động cho anh rồi ạ. Kính anh nhận đeo có vừa vặn không ạ? Nếu gọng hơi rộng hay cấn tai, anh ghé bất kỳ cơ sở Eye Plus nào em chỉnh miễn phí cho anh ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "dạ không ạ, em ship rùi anh nha",
+        "vi_sao_hong": "Viết tắt theo kiểu nói chuyện ('rùi') và mở đầu bằng 'dạ không ạ' dễ gây hiểu nhầm là 'không ship', phải đọc hết câu mới rõ nghĩa. Với khách đang khó chịu, cách diễn đạt này càng dễ gây bực.",
+        "nen_noi": "Dạ bên em có ship ạ, đơn của anh em đã gửi đi rồi anh nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "vâng ah",
+        "vi_sao_hong": "Không đặt bất kỳ bước tiếp theo nào cho khách. Đây là khách đã mua hàng — cơ hội tốt để mời tới cửa hàng kiểm tra lại gọng, giới thiệu chính sách bảo hành, nhưng tư vấn viên bỏ trôi hoàn toàn.",
+        "nen_noi": "Dạ vâng em đã xử lý ạ. Tiện đây em gửi anh thông tin: Eye Plus bảo hành gọng và vệ sinh kính miễn phí trọn đời, anh ghé cơ sở gần nhất bất cứ lúc nào em phục vụ anh ạ.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Ko mình lại mất công chặn\" — đây là lời cảnh báo cuối cùng của khách, là thời điểm bắt buộc phải xin lỗi và xác nhận đã xử lý; tư vấn viên chỉ đáp \"vâng ah\" nên hội thoại kết thúc trong trạng thái khách vẫn khó chịu và có ý định chặn page.",
+    "ghi_chu": "Hội thoại rất ngắn, thuộc nhóm chăm sóc sau bán chứ không phải tư vấn mua mới, nên trục chot_buoc_tiep được chấm theo tiêu chí 'có mời khách quay lại cửa hàng / giữ quan hệ' thay vì xin số điện thoại (khách đã mua nên bên em đã có số). Vấn đề gốc là lỗi hệ thống gửi tin tự động cho khách đã chốt đơn — cần rà soát lại phân luồng kịch bản. Vấn đề của tư vấn viên là phản hồi quá cụt, không xin lỗi và không cứu vãn quan hệ khi khách đã nêu rõ ý định chặn.",
+    "conv_id": "1416611528598331_28309132435424311",
+    "co_sdt_that": 0,
+    "tin_khach": 4,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-14T03:13:49+00:00",
+    "_tokens": {
+      "vao": 240,
+      "doc_cache": 2314,
+      "ra": 2162
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 4,
+      "the_dan_dat": 4,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 1,
+      "ngon_tu": 7,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 42,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Tròng kính đổi màu có giá từ 480k trở lên, mình xem thích tròng có màu gì ạ",
+        "vi_sao_hay": "Trả lời đúng thứ khách hỏi (giá tròng đổi màu), có khoảng giá cụ thể và kèm một câu hỏi mở để giữ nhịp hội thoại, không để khách im lặng rồi thoát."
+      },
+      {
+        "trich_dan": "Mình đang quan tâm đến sản phẩm gọng kính hay tròng kính hay kính râm để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hay": "Xét riêng về cách xưng hô thì đúng chuẩn Eye Plus: xưng 'em', gọi khách 'mình', có 'ạ' cuối câu, lịch sự và dễ đọc."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Mình đang quan tâm đến sản phẩm gọng kính hay tròng kính hay kính râm để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hong": "Đây là câu mẫu dán sẵn, gửi ngay sau khi khách đã nói rõ 'Xin giá tròng kính đổi mầu'. Khách phải trả lời lại thứ mình vừa nói, dễ gây cảm giác không ai đọc tin của mình.",
+        "nen_noi": "Dạ em chào mình, tròng đổi màu bên em có ạ. Mình cho em hỏi mình đeo kính có độ hay mắt không độ để em báo đúng mức giá nhé ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Mắt ko độ",
+        "vi_sao_hong": "Khách đưa thông tin quan trọng là mắt không độ nhưng tư vấn viên không hề phản hồi lại ý này, chỉ gửi ảnh rồi báo giá chung. Lẽ ra phải khẳng định luôn là mắt không độ thì giá tròng đổi màu cố định, không phụ thuộc số độ, để khách yên tâm.",
+        "nen_noi": "Dạ mắt mình không độ thì tròng đổi màu bên em giá cố định từ 480k ạ, không phát sinh thêm theo độ đâu mình nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "Tròng kính đổi màu có giá từ 480k trở lên, mình xem thích tròng có màu gì ạ",
+        "vi_sao_hong": "Đã sang lượt trao đổi thứ hai, khách có nhu cầu rõ ràng nhưng tư vấn viên kết thúc bằng một câu hỏi về màu mà không xin số điện thoại, không mời khách qua cửa hàng. Hội thoại dừng lại ở chỗ khách có thể bỏ đi bất cứ lúc nào.",
+        "nen_noi": "Dạ mình để lại giúp em số điện thoại, em gửi bảng màu và báo giá chi tiết cho mình ạ. Hoặc mình ghé cơ sở gần nhất, bên em đo mắt miễn phí và cho mình thử trực tiếp màu tròng luôn cho dễ chọn ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "[hình ảnh/đính kèm]",
+        "vi_sao_hong": "Gửi hình nhưng không kèm một dòng giải thích hình đó là gì (bảng màu, mẫu tròng hay bảng giá), khách phải tự đoán nên dễ lướt qua.",
+        "nen_noi": "Dạ em gửi mình bảng màu tròng đổi màu bên em đang có ạ, mình xem thử ưng tông nào em tư vấn kỹ hơn nhé.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Mình đang quan tâm đến sản phẩm gọng kính hay tròng kính hay kính râm để em tư vấn mình chi tiết hơn ạ\" — câu mẫu này làm mất một lượt trao đổi quý giá ngay đầu hội thoại; nếu thay bằng câu hỏi về độ mắt thì đã sớm có cớ tự nhiên để mời khách tới cửa hàng đo mắt miễn phí và chốt lịch.",
+    "ghi_chu": "Hội thoại rất ngắn, khách chỉ nhắn 3 tin và chưa phát sinh tình huống chần chừ hay chê đắt nên trục xử lý từ chối chấm mức trung tính 5, chưa có dữ liệu đánh giá. Khách vẫn đang quan tâm và chưa rời đi, nhưng cơ hội bị bỏ lửng vì không có bất kỳ động tác xin số điện thoại hay mời tới cơ sở nào. Nhắc tư vấn viên: với khách mắt không độ, lý do mời tới cửa hàng là thử màu tròng trực tiếp — đây là cái cớ rất mạnh, không dùng là lãng phí.",
+    "conv_id": "1416611528598331_28385308924480294",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-06T09:17:32+00:00",
+    "_tokens": {
+      "vao": 282,
+      "doc_cache": 2314,
+      "ra": 2358
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 3,
+      "the_dan_dat": 3,
+      "xu_ly_tu_choi": 2,
+      "chot_buoc_tiep": 1,
+      "ngon_tu": 4,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 17,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "loại này dùng cho cả mắt có độ hoặc 0 độ ạ",
+        "vi_sao_hay": "Gỡ đúng hiểu lầm của khách khi khách nói \"Mình tưởng kính thời trang cơ\", giữ được khách ở lại cuộc trò chuyện."
+      },
+      {
+        "trich_dan": "anh thích đổi màu gì ạ",
+        "vi_sao_hay": "Câu hỏi mở đúng hướng, khai thác được nhu cầu thật và nhờ đó khách tự nói ra \"muốn đổi màu trắng sang đen khi gặp ánh nắng và tia uv\"."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "anh cho em xin số độ nha",
+        "vi_sao_hong": "Khách vừa nói \"Mình tưởng kính thời trang cơ\" tức là khách nghĩ mình không cần độ, tư vấn viên vẫn hỏi lại số độ lần hai mà không xử lý thắc mắc trước, khiến khách phải tự đính chính \"Mình ko cận và ko viễn shop ạ\".",
+        "nen_noi": "Dạ tròng đổi màu bên em dùng được cho cả mắt không độ anh nhé, vẫn đeo như kính thời trang bình thường. Anh đang cần kính để đeo đi ngoài trời hay dùng máy tính nhiều ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "anh chọn loại giá bao nhiêu ạ",
+        "vi_sao_hong": "Đây là lượt chốt quan trọng nhất: khách đã nói rõ nhu cầu (0 độ, đổi màu trắng sang đen, chống UV) nhưng tư vấn viên đẩy ngược trách nhiệm chọn cho khách, không xin số điện thoại cũng không mời tới cửa hàng, hội thoại treo lửng.",
+        "nen_noi": "Dạ với nhu cầu 0 độ, đổi màu nhanh và chống tia UV thì em gợi ý anh 2 mẫu phù hợp nhất. Anh cho em xin số điện thoại/Zalo để em gửi báo giá và ưu đãi đang chạy, hoặc anh ghé cơ sở gần nhất em cho anh thử trực tiếp ngoài nắng luôn ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "[media] MỘT CHIẾC KÍNH 3 TRẢI NGHIỆM Một ngày của anh em có thể bắt đầu với máy tính, bước ra ngoài gặp nắng rồi lại trở về làm việc với điện thoại.",
+        "vi_sao_hong": "Dán nguyên bài quảng cáo dài, không cá nhân hoá theo nhu cầu khách, lại còn bị cắt cụt giữa chừng (\"Từ bàn làm việc đến n\"), không kèm bất kỳ câu dẫn bước tiếp theo nào.",
+        "nen_noi": "Dạ loại 3in1 này hợp với anh nè: trong nhà thì trong suốt, ra nắng tự đổi màu, dùng máy tính thì chống ánh sáng xanh. Anh ghé cửa hàng em cho anh thử tại chỗ nhé, đo mắt miễn phí luôn ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Chào anh, Tròng đổi màu shop có nhiều loại, giá từ 480k trở lên . Anh có cận hay loạn viễn gì không ạ.Nếu có anh cho em xin số độ cụ thể em tư vấn nha",
+        "vi_sao_hong": "Mở đầu đã nêu giá và hỏi độ ngay nhưng suốt cả hội thoại không một lần mời khách tới cơ sở hay nhắc dịch vụ đo mắt miễn phí — mất hoàn toàn cơ hội kéo khách về cửa hàng.",
+        "nen_noi": "Dạ anh cho em xin số độ hoặc anh ghé cơ sở gần nhất, bên em đo mắt miễn phí rồi tư vấn tròng đổi màu hợp với anh nhất ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "anh cho em xin số độ nha",
+        "vi_sao_hong": "Nhiều tin nhắn viết không hoa đầu câu, thiếu dấu câu, lỗi khoảng trắng (\"480k trở lên . Anh\", \"không ạ.Nếu\"), dùng ký hiệu tắt \"0 độ\" thay vì \"không độ\" — thiếu chỉn chu so với chuẩn Eye Plus.",
+        "nen_noi": "Dạ anh cho em xin số độ của anh để em tư vấn loại tròng phù hợp nhất ạ.",
+        "muc_do": "nhe"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "[hình ảnh/đính kèm]",
+        "vi_sao_hong": "Gửi hình ảnh trống không kèm lời dẫn, ngay sau khi khách nói \"Mình ko cận và ko viễn shop ạ\" — khách không hiểu hình đó là gì và liên quan thế nào tới câu mình vừa nói.",
+        "nen_noi": "Dạ em gửi anh vài mẫu tròng đổi màu đang bán chạy cho khách không độ ạ, anh xem thử nha.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Mình 0 độ muốn đổi màu trắng sang đen khi gặp ánh nắng và tia uv\" — khách tự mô tả trọn vẹn nhu cầu, đây là thời điểm vàng để chốt số điện thoại hoặc hẹn khách ghé thử tròng, nhưng tư vấn viên lại hỏi \"anh chọn loại giá bao nhiêu ạ\" và đánh rơi cơ hội.",
+    "ghi_chu": "Hội thoại ngắn (khách nhắn 4 tin) nhưng khách có nhu cầu rõ ràng và chủ động cung cấp thông tin — đây là lead chất lượng bị bỏ lỡ. Vấn đề cốt lõi không phải kiến thức sản phẩm mà là tư vấn viên trả lời rời rạc theo từng câu hỏi, không nghe kỹ tín hiệu của khách (hỏi lại số độ lần hai) và kết thúc bằng câu đẩy ngược về phía khách thay vì chốt bước tiếp theo. Đề xuất: ngay sau lượt thứ 2-3 phải đưa ra lời mời tới cơ sở kèm nhấn mạnh đo mắt miễn phí, và luôn kết mỗi tin nhắn bằng một câu hỏi/lời mời có hướng.",
+    "conv_id": "1416611528598331_28336945692650312",
+    "co_sdt_that": 0,
+    "tin_khach": 4,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-26T08:46:41+00:00",
+    "_tokens": {
+      "vao": 669,
+      "doc_cache": 2314,
+      "ra": 2944
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 4,
+      "the_dan_dat": 5,
+      "xu_ly_tu_choi": 4,
+      "chot_buoc_tiep": 3,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 3
+    },
+    "diem_tong": 25,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ combo 5in1 bao gồm: Tròng Vision X đổi màu khói 1.60 có chống ánh sáng xanh, chống tia uv, lọc ánh sáng xanh, hạn chế bám hơi nước và hạn chế trầy xước giá 1.150k/cặp; được tặng 1 gọng kính trong bst New Day",
+        "vi_sao_hay": "Trả lời đúng trọng tâm câu hỏi '5 in 1 là gì', liệt kê rõ quyền lợi và có giá cụ thể nên khách hình dung được giá trị."
+      },
+      {
+        "trich_dan": "Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn",
+        "vi_sao_hay": "Đặt câu hỏi khai thác đúng nghiệp vụ, mở đường tự nhiên sang việc mời khách tới đo mắt miễn phí."
+      },
+      {
+        "trich_dan": "bên em có đo mắt miễn phí tại tất cả các cơ sở. Dạ mình ở khu vực nào vậy ạ, nếu tiện mình ghé cơ sở bên em trải nhiệm sản phẩm cho dễ chọn",
+        "vi_sao_hay": "Có nêu lợi ích miễn phí kèm lời mời ghé cửa hàng — đúng mục tiêu hội thoại, dù sau đó không giữ được nhịp."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Mình ở đâu em check địa chỉ gần nhất tiện ghé ạ",
+        "vi_sao_hong": "Khách đã trả lời 'Hcm' từ trước và tư vấn viên cũng đã gửi danh sách 6 store tại HCM, nhưng vẫn hỏi lại khu vực lần thứ ba khiến khách thấy mình không được lắng nghe.",
+        "nen_noi": "Dạ anh ở HCM thì mình gần quận nào ạ, em chỉ đúng store tiện đường nhất để anh ghé thử gọng luôn ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "dạ anh ở khu vực nào ạ",
+        "vi_sao_hong": "Khách hỏi rõ 'Ctrinh này còn ko ahop' nhưng tư vấn viên không xác nhận chương trình còn hay hết, trả lạc sang câu hỏi khu vực — đúng câu khách quan tâm nhất lại bị bỏ qua.",
+        "nen_noi": "Dạ chương trình vẫn đang áp dụng tới hết tháng 10 anh nhé. Anh cho em xin khu vực để em giữ mẫu tại store gần anh nhất ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "Để mình qua store",
+        "vi_sao_hong": "Khách đã chủ động nói sẽ tới cửa hàng — đây là lúc vàng để chốt khung giờ và xin số điện thoại, nhưng tư vấn viên chỉ gửi tiếp ảnh ưu đãi mà không chốt gì.",
+        "nen_noi": "Dạ tuyệt quá ạ. Anh dự định ghé hôm nay hay cuối tuần ạ? Anh cho em xin số điện thoại để em giữ mẫu gọng anh thích và báo trước cho store chuẩn bị đo mắt, khỏi phải chờ ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Em chào anh. Em là Ngọc - nhân viên tư vấn , em xin phép được hỗ trợ mình nhé ạ ❤️",
+        "vi_sao_hong": "Câu chào mẫu bị gửi lặp lại hai lần trong cùng một hội thoại, tạo cảm giác máy móc và như vừa bị chuyển cho người khác.",
+        "nen_noi": "Dạ em Ngọc đây ạ, em tiếp tục hỗ trợ anh về combo 5in1 nhé ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "🏠 Store 6: 299 Lê Văn Sỹ, P.14, Q.3 - 039",
+        "vi_sao_hong": "Thông tin bị cắt cụt giữa chừng, số điện thoại store 6 không đầy đủ, khách không liên hệ được.",
+        "nen_noi": "Dạ em gửi lại đầy đủ địa chỉ và số điện thoại 6 cơ sở tại HCM để anh tiện liên hệ ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Mình ở khu vực nào em có hỗ trợ ship hoặc qua em lựa chọn thử ạ ^^",
+        "vi_sao_hong": "Đưa ra hai lựa chọn mơ hồ và lặp lại câu hỏi cũ thay vì đề xuất một bước cụ thể; khách phải tự nghĩ bước tiếp theo.",
+        "nen_noi": "Dạ anh cho em xin số điện thoại, em nhờ store gần anh nhất giữ sẵn mẫu gọng và sắp lịch đo mắt miễn phí cho anh ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "nếu tiện mình ghé cơ sở bên em trải nhiệm sản phẩm cho dễ chọn",
+        "vi_sao_hong": "Sai chính tả 'trải nhiệm' (đúng là 'trải nghiệm'), làm giảm độ chuyên nghiệp của thương hiệu.",
+        "nen_noi": "Dạ nếu tiện mời anh ghé cơ sở bên em trải nghiệm sản phẩm trực tiếp cho dễ chọn ạ.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Để mình qua store\" — khách tự nguyện cam kết tới cửa hàng, chỉ cần tư vấn viên chốt khung giờ và xin số điện thoại là thắng, nhưng tư vấn viên lại quay về hỏi khu vực nên hội thoại dừng ở mức quan tâm.",
+    "ghi_chu": "Khách có nhu cầu rõ và thiện chí cao (chủ động hỏi chi nhánh, hỏi combo, nói sẽ qua store). Thất bại chủ yếu đến từ việc tư vấn viên lặp đi lặp lại câu hỏi khu vực tới ba lần, không xác nhận trực tiếp 'chương trình còn hay hết' dù khách hỏi hai lần, và tuyệt đối không xin số điện thoại ở bất kỳ lượt nào. Hội thoại kết thúc bằng câu hỏi của tư vấn viên nên khách vẫn có thể quay lại, nhưng không có dữ liệu liên hệ để chủ động theo đuổi.",
+    "conv_id": "1416611528598331_28561931346840222",
+    "co_sdt_that": 0,
+    "tin_khach": 8,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca tối 18-23h",
+    "bat_dau": "2026-10-27T12:16:23+00:00",
+    "_tokens": {
+      "vao": 1520,
+      "doc_cache": 2314,
+      "ra": 2944
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 8,
+      "the_dan_dat": 8,
+      "xu_ly_tu_choi": 6,
+      "chot_buoc_tiep": 8,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 5
+    },
+    "diem_tong": 41,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ mẫu gọng này có giá 650k, Nếu cắt tròng đi kèm em có ưu đãi giảm 20% giá gọng còn 520k, mình đang có nhu cầu sử dụng kính 0 độ hay kính có độ để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hay": "Trả lời đúng câu khách hỏi (giá gọng), gắn thêm ưu đãi tạo lý do cắt tròng, và kết bằng câu hỏi mở để giữ hội thoại chạy tiếp thay vì dừng lại ở con số."
+      },
+      {
+        "trich_dan": "Bên em có đo mắt miễn phí tại tất cả các cơ sở, mình ở khu vực nào vậy ạ",
+        "vi_sao_hay": "Khách nói 'em chưa đo lại nữa' — đây đúng là chỗ cần chuyển từ chat sang cửa hàng. Tư vấn viên biến điểm yếu (chưa biết độ) thành lý do tự nhiên để mời khách ghé."
+      },
+      {
+        "trich_dan": "mình hẹn lịch qua cửa hàng bên em gửi tặng thêm voucher 50k cho tròng kính nữa nhé (không áp dụng chung combo tặng gọng)",
+        "vi_sao_hay": "Tạo động lực cụ thể để khách hẹn lịch, kèm ghi rõ điều kiện áp dụng nên không gây hiểu nhầm về sau."
+      },
+      {
+        "trich_dan": "Dạ mình cho em xin số điện thoại em lưu thông tin ưu đãi và gửi voucher giảm tròng kính, qua mình đọc số để được áp dụng nhé ạ",
+        "vi_sao_hay": "Xin số đúng thời điểm (sau khi đã trao đổi 3-4 lượt và đã có lý do rõ ràng), gắn với lợi ích cho khách chứ không xin khơi khơi."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "tư vấn giúp em tròng kính cận luôn nha shop",
+        "vi_sao_hong": "Khách phải nhắn lại lần hai ('vấn giúp em tròng kính có độ luôn nha shop') vì lượt đầu không được phản hồi, giữa hai tin lại chen tin tự động 'Hôm qua em tư vấn có điều gì mình còn thắc mắc không ạ 🥹' — chứng tỏ hội thoại bị bỏ qua đêm, dễ mất khách.",
+        "nen_noi": "Dạ em xin lỗi vì phản hồi mình hơi trễ ạ. Em tư vấn tròng cận cho mình ngay đây nhé.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "🏠 Store 6: 299 Lê Văn Sỹ, P.14, Q.3 - 039",
+        "vi_sao_hong": "Danh sách cơ sở bị cắt cụt giữa chừng, số điện thoại chi nhánh không đầy đủ, khách muốn gọi cũng không gọi được.",
+        "nen_noi": "Dạ em gửi mình danh sách cơ sở tại TP.HCM, mình cho em biết mình tiện quận nào để em gửi địa chỉ và số hotline chi nhánh gần nhất ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Chi nhánh EYE PLUS tại Hồ Chí Minh : 🏠 Store 1: 600 Lê Hồng Phong , P.10, Q.10 - 0904 136 377. 🏠 Store 2: 56 Nguyễn Cư Trinh - P. Phạm ngũ lão, Q.1 - 0904 215 377...",
+        "vi_sao_hong": "Dán nguyên khối 6 địa chỉ dài khiến khách khó đọc trên điện thoại. Khách đã nói ở HCM nhưng chưa nói quận, nên hỏi quận trước rồi gửi 1-2 cơ sở gần nhất sẽ dễ chốt hơn.",
+        "nen_noi": "Dạ mình ở quận nào ạ để em gửi cơ sở gần mình nhất cho tiện di chuyển nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "tròng kính bên em có giá từ 180k trở lên tùy công nghệ mình mong muốn",
+        "vi_sao_hong": "Khách đã cho biết độ cũ khoảng 2.5 nhưng tư vấn viên chỉ báo mức giá sàn chung chung, không gợi ý 1-2 loại tròng phù hợp với độ đó (mỏng, chống ánh sáng xanh...) nên khách khó hình dung giá trị.",
+        "nen_noi": "Dạ với độ khoảng 2.5 thì em thường tư vấn mình dòng tròng mỏng chống ánh sáng xanh để đeo nhẹ và đỡ mỏi mắt ạ. Em sẽ báo mình mức giá chính xác sau khi đo lại độ tại cửa hàng nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn",
+        "vi_sao_hong": "Câu thiếu chữ 'Dạ' mở đầu và thiếu dấu hỏi cuối câu, đọc lên cụt và hơi khô so với giọng Eye Plus.",
+        "nen_noi": "Dạ mình đã có số độ cụ thể chưa ạ, để em tư vấn tròng cho chính xác hơn nhé.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Bên em có đo mắt miễn phí tại tất cả các cơ sở, mình ở khu vực nào vậy ạ\" — đây là chỗ quyết định: sau khi khách thừa nhận chưa đo lại độ, tư vấn viên lập tức lấy đo mắt miễn phí làm lý do kéo khách về cửa hàng, nhờ vậy khách khai khu vực HCM và mạch hội thoại đi thẳng tới bước hẹn lịch + xin số.",
+    "ghi_chu": "Hội thoại đi đúng quy trình: báo giá gọng → hỏi nhu cầu → hỏi số độ → mời đo mắt miễn phí → gửi cơ sở → tặng voucher → xin số điện thoại. Điểm trừ lớn nhất không nằm ở kỹ năng tư vấn mà ở vận hành: khách bị bỏ lỡ một lượt phải nhắn lại, tin tự động chen vào, và danh sách cơ sở bị cắt cụt. Khách chưa phản hồi sau lời xin số nên chưa thể tính là đã lấy được số hay chốt được lịch; cần follow-up lại trong ngày. Trục xử lý từ chối chấm ở mức trung bình vì khách gần như không đưa ra phản đối nào để đánh giá.",
+    "conv_id": "1416611528598331_28444181045253560",
+    "co_sdt_that": 0,
+    "tin_khach": 5,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-28T06:41:46+00:00",
+    "_tokens": {
+      "vao": 1439,
+      "doc_cache": 2314,
+      "ra": 3034
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 5,
+      "the_dan_dat": 3,
+      "xu_ly_tu_choi": 2,
+      "chot_buoc_tiep": 2,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 22,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "để cắt kính đa tròng thì cần phải ghé cơ sở đo trực tiếp từng góc nhìn, rồi từ đó mới tư vấn loại tròng được. Mình ở khu vực nào vậy ạ",
+        "vi_sao_hay": "Giải thích đúng lý do nghiệp vụ vì sao không báo giá chính xác qua chat, đồng thời có một câu hỏi mở về khu vực để dẫn khách về cửa hàng — đây là lượt tư vấn tốt nhất của cả hội thoại."
+      },
+      {
+        "trich_dan": "Dạ tròng đổi màu giá tầm 2 triệu 1 cặp ạ",
+        "vi_sao_hay": "Trả lời thẳng vào câu hỏi mới của khách, có con số cụ thể nên khách không cảm thấy bị né tránh."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Đa tròng có giá từ 500k trở lên tùy số độ chi tiết và nhu cầu của mình về tròng kính ạ",
+        "vi_sao_hong": "Đây là câu đã gửi nguyên văn ở lượt trước, dán lại lần hai khi khách hỏi 'giá cụ thể thế nào?'. Khách hỏi lại tức là câu trả lời cũ chưa đủ, lặp y hệt khiến khách thấy bị trả lời máy móc.",
+        "nen_noi": "Dạ để mình hình dung rõ hơn, đa tròng bên em có 3 mức phổ biến: từ 500k, 1 triệu 2 và 2 triệu 5 một cặp, khác nhau ở độ rộng vùng nhìn ạ. Mình cho em xin số độ hiện tại hoặc số điện thoại, em báo mức giá sát nhất cho mình nhé.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "Dạ tròng đổi màu giá tầm 2 triệu 1 cặp ạ",
+        "vi_sao_hong": "Đây là lượt trao đổi thứ 3, khách đã hỏi giá liên tục tức là đang quan tâm thật, nhưng tư vấn viên báo giá xong rồi dừng, không xin số điện thoại cũng không mời khách tới cơ sở. Hội thoại đứt ngay tại đây.",
+        "nen_noi": "Dạ tròng đổi màu đa tròng tầm 2 triệu 1 cặp ạ. Bên em đo mắt miễn phí ở tất cả cơ sở, mình để lại số điện thoại em giữ lịch và báo giá chính xác theo số độ cho mình nhé ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "mat_khach_khi_chan_chu",
+        "trich_dan": "Đa tròng giá cụ thể thế nào?",
+        "vi_sao_hong": "Khách hỏi lại lần hai là tín hiệu khách chưa hài lòng với khoảng giá mơ hồ 'từ 500k trở lên'. Tư vấn viên không nhận ra tín hiệu này, không đưa bảng giá theo mức độ cũng không giải thích vì sao khoảng giá rộng.",
+        "nen_noi": "Dạ em hiểu mình cần con số rõ ràng ạ. Đa tròng chênh giá theo vùng nhìn và số độ: bản cơ bản từ 500k, bản cao cấp vùng nhìn rộng khoảng 2–3 triệu một cặp. Mình đang đeo mấy độ ạ, em báo luôn mức tương ứng cho mình.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Mình ở khu vực nào vậy ạ",
+        "vi_sao_hong": "Khách không trả lời câu hỏi này, nhưng tư vấn viên bỏ luôn, không hỏi lại ở các lượt sau và cũng không chuyển sang hướng xin số điện thoại. Một câu hỏi dẫn dắt duy nhất bị thả trôi.",
+        "nen_noi": "Dạ mình đang ở quận/khu vực nào để em gợi ý cơ sở gần nhất ạ? Hoặc mình để lại số điện thoại, em nhắn địa chỉ và sắp lịch đo mắt miễn phí cho mình luôn nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Eye Plus xin chào",
+        "vi_sao_hong": "Hệ thống đã chào khách trước đó ('Eye Plus xin chào Linh Vo Ta...'), tư vấn viên chào lại cụt lủn, không xưng em, không gọi tên khách, tạo cảm giác rời rạc và tốn một lượt tin nhắn.",
+        "nen_noi": "Dạ em chào anh/chị Linh, em hỗ trợ mình về kính đa tròng ngay đây ạ.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"Đa tròng giá cụ thể thế nào?\" — đây là lúc khách chủ động hỏi lại lần hai, cơ hội vàng để đưa bảng giá theo mức và xin số điện thoại/số độ; tư vấn viên dán lại đúng câu cũ nên mất hẳn đà dẫn dắt, phần còn lại chỉ là hỏi–đáp giá rời rạc.",
+    "ghi_chu": "Hội thoại ngắn, khách chỉ nhắn 3 tin và đều là câu hỏi về giá — tín hiệu quan tâm rõ ràng nên đây là ca đáng tiếc. Kiến thức sản phẩm của tư vấn viên ổn (giải thích đúng việc cần đo trực tiếp từng góc nhìn), lỗi nằm hoàn toàn ở khâu dẫn dắt và chốt: suốt hội thoại không một lần xin số điện thoại, không mời đo mắt miễn phí, không hẹn cơ sở. Khách chưa nói lời từ chối nên vẫn còn cửa follow-up: nên nhắn lại trong vòng vài giờ với bảng giá đa tròng theo mức và một lời mời đo mắt miễn phí kèm xin số điện thoại.",
+    "conv_id": "1416611528598331_28451939584480461",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "(không nêu tên)",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-12T08:20:11+00:00",
+    "_tokens": {
+      "vao": 860,
+      "doc_cache": 2314,
+      "ra": 2930
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 8,
+      "the_dan_dat": 6,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 4,
+      "ngon_tu": 6,
+      "loi_ky_thuat": 5
+    },
+    "diem_tong": 34,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "dạ mẫu gọng này có giá 680k, Nếu cắt tròng đi kèm em có ưu đãi giảm 20% giá gọng còn 544k, mình đang có nhu cầu sử dụng kính 0 độ hay kính có độ để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hay": "Trả lời đúng câu khách hỏi (giá gọng), gắn thêm ưu đãi cắt tròng để tạo lý do mua combo, và kết bằng một câu hỏi mở đẩy hội thoại đi tiếp thay vì dừng lại."
+      },
+      {
+        "trich_dan": "Em chào anh. Em là Ngọc - nhân viên tư vấn , em xin phép được hỗ trợ mình nhé ạ ❤️",
+        "vi_sao_hay": "Giới thiệu tên, xưng hô đúng chuẩn Eye Plus, tạo cảm giác có người thật đang hỗ trợ chứ không phải bot."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_chot",
+        "trich_dan": "dạ anh xem tiện ghé cơ sở nào bên em ạ",
+        "vi_sao_hong": "Đây là câu chốt yếu nhất có thể: đẩy toàn bộ quyết định về phía khách, không xin số điện thoại, không đề xuất khung giờ, không hỏi khách ở khu vực nào để gợi ý cơ sở gần nhất. Khách đã hỏi địa chỉ tức là đang rất gần bước tới cửa hàng — đây là thời điểm vàng để chốt.",
+        "nen_noi": "Dạ anh đang ở khu vực nào ạ, em gợi ý cơ sở gần nhất cho tiện. Anh để lại giúp em số điện thoại, em giữ sẵn mẫu gọng này và báo trước cho cửa hàng, anh qua là đo mắt miễn phí rồi thử kính luôn ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "🏠 Store 6 : 272 Nguyễn Trãi, P.Trung Văn, Q.Nam Từ L",
+        "vi_sao_hong": "Danh sách cơ sở bị cắt cụt giữa chừng, thiếu luôn số điện thoại của Store 6 (và có thể thiếu các cơ sở phía sau). Khách đọc tới đây sẽ thấy thiếu chuyên nghiệp và có thể không tìm được cơ sở gần mình.",
+        "nen_noi": "Dạ em gửi anh danh sách cơ sở Eye Plus tại Hà Nội ạ. Anh ở gần khu nào để em gửi địa chỉ và số điện thoại chi nhánh gần nhất cho anh ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "Chi nhánh EYE PLUS tại Hà nội : 🏠 Store 1 :133 Tôn Đức Thắng, P. Hàng bột, Q.Đống Đa - 0904 107 377 🏠 Store 2: 38 Nguyễn Khang, P.Yên Hoà, Q Cầu Giấy - 0904585377",
+        "vi_sao_hong": "Dội nguyên một khối 6 địa chỉ khiến khách phải tự xử lý thông tin. Đáng lẽ phải hỏi ngược khu vực của khách rồi chỉ đưa 1-2 cơ sở phù hợp để khách dễ ra quyết định.",
+        "nen_noi": "Dạ bên em có 6 cơ sở tại Hà Nội ạ. Anh cho em xin khu vực anh hay di chuyển, em chỉ đúng cơ sở gần nhất và hẹn giờ để anh qua không phải chờ ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Bên mình cs ở đâu HN vậy Shop",
+        "vi_sao_hong": "Khách lướt qua câu hỏi '0 độ hay có độ' của tư vấn viên, nhưng tư vấn viên cũng bỏ luôn, không quay lại khai thác nhu cầu. Mất cơ hội dẫn sang kịch bản đo mắt miễn phí — lý do mạnh nhất để mời khách tới cửa hàng.",
+        "nen_noi": "Dạ em gửi anh các cơ sở ngay ạ. Tiện anh cho em hỏi mình dùng kính có độ hay 0 độ ạ, nếu có độ thì qua cửa hàng em đo mắt miễn phí rồi tư vấn tròng phù hợp cho anh luôn.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Bên mình cs ở đâu HN vậy Shop\" — đây là tín hiệu mua rõ nhất trong cả hội thoại, khách đã chuyển từ hỏi giá sang hỏi đường đi; nếu ở đúng lượt này tư vấn viên hỏi khu vực và xin số điện thoại để giữ gọng thì gần như chắc chắn lấy được thông tin khách.",
+    "ghi_chu": "Hội thoại ngắn, khách chỉ nhắn 3 tin (1 ảnh + 2 câu hỏi) và chưa từ chối hay chê đắt nên trục xu_ly_tu_choi chấm mức trung tính 5 vì không có dữ kiện quan sát. Điểm tổng là tổng 6 trục (thang 60). Kết quả xếp 'khách còn quan tâm': khách chưa bỏ đi, vẫn đang hỏi địa chỉ, nhưng tư vấn viên kết thúc bằng câu mở thụ động nên không thu được số điện thoại lẫn lịch hẹn. Ưu tiên đào tạo: tập phản xạ xin số điện thoại ngay khi khách hỏi địa chỉ cửa hàng.",
+    "conv_id": "1416611528598331_28654531230905309",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-25T10:05:11+00:00",
+    "_tokens": {
+      "vao": 980,
+      "doc_cache": 2314,
+      "ra": 2651
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 8,
+      "the_dan_dat": 6,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 3,
+      "ngon_tu": 5,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 52,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Nếu cắt tròng đi kèm em có ưu đãi giảm 20% giá gọng, mình đang có nhu cầu sử dụng kính 0 độ hay kính có độ để em tư vấn mình chi tiết hơn ạ",
+        "vi_sao_hay": "Vừa đưa ưu đãi tạo lý do mua trọn bộ, vừa đặt câu hỏi mở đúng lúc để khai thác nhu cầu — nhờ câu này khách mới khai ra độ cận 5.5, loạn 3.75."
+      },
+      {
+        "trich_dan": "vì độ loạn của anh đang chưa chắc chắn lâu chưa đo, thì tư vấn tròng cũng chưa hoàn toàn chính xác, anh ghé cơ sở bên em đo lại mắt rồi cắt kính cho yên tâm ạ",
+        "vi_sao_hay": "Lý do mời tới cửa hàng rất hợp lý và đúng nghiệp vụ: độ loạn cao thì phải đo lại, khách không thấy bị ép bán."
+      },
+      {
+        "trich_dan": "Bên em có đo mắt miễn phí tại tất cả các cơ sở, anh ở khu vực nào vây ạ",
+        "vi_sao_hay": "Chủ động bắc cầu sang bước tới cửa hàng bằng quyền lợi miễn phí, đặt câu hỏi khu vực để dẫn tới hẹn lịch."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_chot",
+        "trich_dan": "dạ kĩ thuật sẽ xem được đó ạ",
+        "vi_sao_hong": "Đây là lượt cuối của hội thoại, khách đang rất quan tâm (hỏi tròng hiện tại 1.67 hay 1.74) nhưng tư vấn viên trả lời cụt rồi dừng, không xin số điện thoại cũng không hẹn lịch. Mất cơ hội chốt ở đúng thời điểm khách nóng nhất.",
+        "nen_noi": "Dạ kỹ thuật bên em soi máy là ra chiết suất tròng anh đang dùng ạ. Anh để lại giúp em số điện thoại, em giữ sẵn 3 mẫu anh thích và hẹn giờ anh ghé đo mắt miễn phí cho khỏi phải chờ nhé ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "mat_khach_khi_chan_chu",
+        "trich_dan": "Bên em có đo mắt miễn phí tại tất cả các cơ sở, anh ở khu vực nào vây ạ",
+        "vi_sao_hong": "Khách lờ đi câu hỏi khu vực, chuyển sang hỏi tròng chống ánh sáng xanh. Tư vấn viên không nhắc lại lần hai mà để câu hỏi chìm luôn, nên không bao giờ lấy được thông tin liên hệ.",
+        "nen_noi": "Dạ em tư vấn kỹ hơn cho anh nhé. Anh cho em xin khu vực mình ở (hoặc số điện thoại) để em gửi địa chỉ cơ sở gần nhất và đặt lịch đo mắt miễn phí giúp anh ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Mức giá từ 200-220-240-250-300-350-360-380-400-450-500-550-600-60-680-700-750-800-850-900-950-1080-1180-1280-1380-1580k......",
+        "vi_sao_hong": "Dãy giá dài lê thê, không giúp khách quyết định được gì, lại còn gõ sai mốc \"600-60-680\" (thiếu số). Khách hỏi giá mà nhận về một chuỗi số là trải nghiệm rất xấu.",
+        "nen_noi": "Dạ gọng bên em có nhiều phân khúc, phổ biến nhất là 350k-850k ạ. Anh chụp hoặc chỉ giúp em mẫu anh ưng, em báo giá chính xác ngay ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "loạn cao trên 2 - hoga 1.56 bluecut giá 550k - hoga 1.61 bluecut giá 750k - Tròng chemi u2 - u6 1.67 giá 1200- 1360k - tròng chemi u2- u6 1.74 giá 2500 - 2950k - fromeyes 1.60 giá 1.100k - fromeyes 1.67 giá 1.450k - fromeyes 1.74 giá 2.890k - nottica 1.67 giá 1.320k",
+        "vi_sao_hong": "Khối chữ dài dán nguyên bảng giá, tên thương hiệu viết sai/không thống nhất (hoga, fromeyes, chemi, nottica viết thường lẫn lộn), khách khó nuốt. Với độ cận 5.5 loạn 3.75 lẽ ra chỉ nên gợi ý 2 lựa chọn phù hợp.",
+        "nen_noi": "Với độ của anh (cận 5.5, loạn 3.75) em gợi ý 2 lựa chọn cho mỏng và chống ánh sáng xanh tốt: Chemi U6 1.67 giá 1.360k hoặc Fromeyes 1.67 giá 1.450k ạ. Anh ghé đo lại mắt em tính giá cuối chính xác cho mình nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "em gửi một số mẫu gọng nhựa cao cấp và nhựa phối titan, anh xem thích mẫu nào em tue vấn ạ",
+        "vi_sao_hong": "Sai chính tả \"tue vấn\", thiếu \"dạ\" đầu câu và không viết hoa đầu dòng, làm giảm độ chỉn chu của thương hiệu.",
+        "nen_noi": "Dạ em gửi anh một số mẫu gọng nhựa cao cấp và nhựa phối titan ạ, anh thích mẫu nào em tư vấn kỹ hơn nhé.",
+        "muc_do": "nhe"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "anh có thể ưu tiên tham khảo chemi của hàn, hoặc fromeyes của nhật là hai dòng có công nghệ cao khách chọn nhiều hơn",
+        "vi_sao_hong": "Trả lời đúng nhưng chung chung, không chốt giúp khách một phương án cụ thể kèm giá và không gắn với lời mời tới cửa hàng ngay trong cùng lượt.",
+        "nen_noi": "Dạ với độ của anh em khuyên dùng Chemi U6 1.67 của Hàn — chống ánh sáng xanh tốt và cho tròng mỏng nhẹ hơn hẳn. Anh ghé cơ sở gần nhà đo mắt miễn phí, em áp luôn ưu đãi giảm 20% gọng cho mình ạ.",
+        "muc_do": "vua"
+      }
+    ],
+    "buoc_ngoat": "\"Bên em có đo mắt miễn phí tại tất cả các cơ sở, anh ở khu vực nào vây ạ\" — đây là cơ hội chốt tốt nhất của cả hội thoại, nhưng khách lảng sang câu hỏi khác và tư vấn viên không quay lại hỏi lần hai, nên hội thoại trôi về trạng thái hỏi-đáp kỹ thuật rồi kết thúc mà không có thông tin liên hệ.",
+    "ghi_chu": "Hội thoại có chất lượng chuyên môn khá: nắm sản phẩm, biết lý do mời khách tới đo mắt, có đưa ưu đãi 20%. Điểm yếu đúng như lỗi phổ biến — trả lời xong rồi dừng. Khách chủ động hỏi tới 10 lượt, rất ấm, nhưng kết thúc không có số điện thoại, không có lịch hẹn. Ngoài ra cần sửa gấp thói quen dán nguyên dãy giá/bảng giá dài và lỗi chính tả (\"tue vấn\", \"vây ạ\", \"600-60-680\").",
+    "conv_id": "1416611528598331_28642341665429531",
+    "co_sdt_that": 0,
+    "tin_khach": 10,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-10-22T03:50:15+00:00",
+    "_tokens": {
+      "vao": 1461,
+      "doc_cache": 2314,
+      "ra": 3314
+    }
+  },
+  {
+    "diem": {
+      "nghe_dung_y": 5,
+      "the_dan_dat": 4,
+      "xu_ly_tu_choi": 5,
+      "chot_buoc_tiep": 2,
+      "ngon_tu": 7,
+      "loi_ky_thuat": 4
+    },
+    "diem_tong": 27,
+    "ket_qua": "khach_con_quan_tam",
+    "diem_sang": [
+      {
+        "trich_dan": "Em chào anh. Em là Ngọc - nhân viên tư vấn , em xin phép được hỗ trợ mình nhé ạ ❤️",
+        "vi_sao_hay": "Mở đầu có xưng danh cụ thể, chuyển từ tin nhắn tự động sang người thật, tạo cảm giác được chăm sóc riêng."
+      },
+      {
+        "trich_dan": "Bên em đang có ưu đãi mua tròng từ 599k trở lên, tặng gọng kính trong bộ sưu tập New Day đó ạ",
+        "vi_sao_hay": "Chủ động đưa ưu đãi ngay lượt đầu, tạo lý do để khách tiếp tục trao đổi thay vì chỉ chào hỏi suông."
+      },
+      {
+        "trich_dan": "Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn",
+        "vi_sao_hay": "Hỏi đúng thông tin nghiệp vụ cần thiết (số độ) trước khi nói về giá tròng, và thực tế đã khai thác được 'Khách: 3.5 độ shop'."
+      }
+    ],
+    "cho_hong": [
+      {
+        "loai": "khong_nghe_khach",
+        "trich_dan": "Cho mình xem các loại tròng với gọng kính ở đâu nhie",
+        "vi_sao_hong": "Khách hỏi xem hàng ở đâu — đây là tín hiệu muốn tới cửa hàng, nhưng tư vấn viên chỉ gửi ảnh rồi lặp lại câu hỏi số độ, bỏ lỡ cơ hội chốt địa điểm.",
+        "nen_noi": "Dạ em gửi anh một vài mẫu tròng và gọng đang có ạ. Ngoài ra anh ghé trực tiếp cửa hàng Eye Plus gần nhà để thử trực tiếp nhé, anh đang ở khu vực nào để em gửi địa chỉ cơ sở gần nhất ạ?",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "loi_ky_thuat",
+        "trich_dan": "Mình đã có số độ cụ thể chưa để em tư vấn mình tròng cho chính xác hơn",
+        "vi_sao_hong": "Câu này bị gửi lặp nguyên văn hai lần liên tiếp trong hai lượt, trông như dán câu mẫu máy móc, không đọc tin của khách.",
+        "nen_noi": "Dạ em gửi anh hình các mẫu tròng và gọng ạ. Anh cho em xin số độ hiện tại của mình để em báo đúng mức giá tròng nhé ạ.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "khong_chot",
+        "trich_dan": "Dạ anh chọn tròng loại nào ạ",
+        "vi_sao_hong": "Khách đã cung cấp số độ 3.5 — đây là lúc chín muồi nhất để xin số điện thoại hoặc hẹn khách ra cửa hàng đo mắt miễn phí, nhưng tư vấn viên lại ném câu hỏi khó về phía khách và dừng lại.",
+        "nen_noi": "Dạ 3.5 độ thì bên em có sẵn tròng phù hợp ạ. Anh để lại giúp em số điện thoại, em gửi báo giá chi tiết và giữ ưu đãi tặng gọng cho mình, hoặc anh sắp xếp ghé cửa hàng hôm nay để đo mắt miễn phí và thử gọng trực tiếp ạ.",
+        "muc_do": "nang"
+      },
+      {
+        "loai": "khong_dan_dat",
+        "trich_dan": "khách bên em hay chọn tròng chống ánh sáng xanh hoặc đổi màu ạ",
+        "vi_sao_hong": "Chỉ nêu thông tin chung rồi để lửng, không gắn với nhu cầu của khách (công việc, thói quen dùng mắt) và không đề xuất bước tiếp theo.",
+        "nen_noi": "Dạ anh hay dùng máy tính nhiều hay đi ngoài trời nhiều để em tư vấn giữa tròng chống ánh sáng xanh và tròng đổi màu ạ. Anh ghé cửa hàng em cho mình trải nghiệm thử cả hai loại luôn nhé.",
+        "muc_do": "vua"
+      },
+      {
+        "loai": "ngon_tu",
+        "trich_dan": "Em chào anh. Em là Ngọc - nhân viên tư vấn , em xin phép được hỗ trợ mình nhé ạ ❤️",
+        "vi_sao_hong": "Dấu cách trước dấu phẩy, nhiều câu thiếu dấu chấm cuối và thiếu dấu hỏi ở câu hỏi ('Mình đã có số độ cụ thể chưa...'), làm tin nhắn kém chỉn chu.",
+        "nen_noi": "Em chào anh, em là Ngọc - nhân viên tư vấn của Eye Plus, em xin phép hỗ trợ mình ạ.",
+        "muc_do": "nhe"
+      }
+    ],
+    "buoc_ngoat": "\"3.5 độ shop\" — khách tự khai số độ, tức đã sẵn sàng đi tiếp; đây là thời điểm vàng để xin số điện thoại hoặc hẹn ra cửa hàng, nhưng tư vấn viên lại hỏi 'Dạ anh chọn tròng loại nào ạ' khiến hội thoại đứng lại.",
+    "ghi_chu": "Hội thoại ngắn, khách chỉ nhắn 3 tin nhưng tín hiệu mua rất rõ (hỏi xem hàng ở đâu, tự cung cấp số độ 3.5). Tư vấn viên nắm sản phẩm nhưng trả lời rời rạc, lặp câu mẫu và kết thúc bằng câu hỏi mở đẩy trách nhiệm quyết định sang khách. Chưa lấy được số điện thoại, chưa hẹn lịch; khách vẫn còn quan tâm nên cần nhắn lại ngay trong ngày với lời mời ghé cửa hàng đo mắt miễn phí kèm mốc thời gian ưu đãi.",
+    "conv_id": "1416611528598331_28712425201772628",
+    "co_sdt_that": 0,
+    "tin_khach": 3,
+    "nhan_vien": "Ngọc",
+    "ca": "Ca ngày 08-18h",
+    "bat_dau": "2026-11-11T10:57:03+00:00",
+    "_tokens": {
+      "vao": 672,
+      "doc_cache": 2314,
+      "ra": 2742
+    }
+  }
+]

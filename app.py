@@ -1781,6 +1781,31 @@ def tv_dashboard_page():
     return resp
 
 
+@app.route("/tv/kpi.json")
+@login_required
+def tv_kpi_json():
+    """Số của màn hình TV ở dạng JSON — cho widget ngoài tự vẽ giao diện riêng.
+
+    Vì sao có đường này: thu nhỏ nguyên trang TV xuống cỡ widget (480px) thì
+    chữ bé như kiến, không đọc nổi. Widget cần TỰ VẼ ở cỡ chữ của nó, nên cần
+    số thô chứ không cần HTML.
+
+    DÙNG LẠI sang_liec.tv_kpi() — không tính lại ở đây, để màn hình TV và
+    widget không bao giờ lệch số.
+
+    Xác thực đi chung đường với trang TV (ep_token + thiết bị đã duyệt), xem
+    before_request và tv_dashboard_page.
+    """
+    dev_token = request.args.get("dev", "").strip() or request.cookies.get("tv_dev", "").strip()
+    if not dev_token or sang_liec.tv_access_status(dev_token) != "approved":
+        return jsonify({"error": "Thiết bị chưa được duyệt"}), 403
+    try:
+        return jsonify(sang_liec.tv_kpi(date.today()))
+    except Exception as e:
+        app.logger.error(f"tv_kpi_json lỗi: {e}", exc_info=True)
+        return jsonify({"error": str(e)[:200]}), 500
+
+
 @app.route("/tv/admin")
 @login_required
 def tv_admin_list():
