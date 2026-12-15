@@ -8,6 +8,7 @@ Trạng thái mỗi ô: 🟢 tốt · 🟡 cần chú ý · 🔴 xấu, kèm mũ
 Pins (lựa chọn nét tích cực CEO ghim) lưu ở shadow.db — state riêng của app.
 """
 import json
+import logging
 import os
 import sqlite3
 import time
@@ -17,6 +18,8 @@ import requests
 from requests.adapters import HTTPAdapter
 
 import inbox_db          # tái dùng pool Postgres (ROLLUP_DATABASE_URL)
+
+_log = logging.getLogger(__name__)
 import shadow            # _db_path() cho shadow.db + decisions
 
 # Session dùng chung cho mọi lượt gọi Pancake — giữ pool kết nối TCP/TLS tới
@@ -1150,6 +1153,22 @@ def tv_kpi(day: date) -> dict:
         "pct_dat_thang": round(_div(tmdt_thang * 100, muc_tieu_tmdt_thang), 1) if muc_tieu_tmdt_thang else None,
     }
 
+    # Khách ghé cơ sở — nguồn NGOÀI kho: API phiếu thị lực của phòng Kinh
+    # doanh, cùng nguồn trang /app/chandung vẽ phễu "Lượt vào". Dùng chung
+    # nguồn để hai màn hình không lệch số. Hỏng API thì trả về rỗng chứ
+    # không kéo sập trang TV — xem khach_ghe.so_lieu().
+    try:
+        import khach_ghe as _kg
+        khach = _kg.so_lieu(day)
+    except Exception as e:
+        _log.warning(f"tv_kpi: không lấy được khách ghé ({e})")
+        khach = {"hom_nay": 0, "thang": 0, "co_so_lieu": False,
+                 "nhu_cau_hom_nay": 0, "chuyen_do_hom_nay": 0,
+                 "pct_nhu_cau_hom_nay": None, "nhu_cau_thang": 0,
+                 "pct_nhu_cau_thang": None}
+    khach["hom_nay_txt"] = f"{khach['hom_nay']:,}".replace(",", ".") if khach["co_so_lieu"] else "—"
+    khach["thang_txt"] = f"{khach['thang']:,}".replace(",", ".") if khach["co_so_lieu"] else "—"
+
     # ROAS TikTok "hôm nay" — nguồn tách riêng (gọi thẳng TikTok API, không
     # qua daily_rollup), vì cách quy đổi khác nhau (TikTok chỉ tính mua OFFLINE
     # tại cửa hàng, có độ trễ khác Facebook). Xem _tiktok_roas_today().
@@ -1229,6 +1248,7 @@ def tv_kpi(day: date) -> dict:
         "cost_rows": cost_rows,
         "thang_pace": thang_pace,
         "tmdt": tmdt,
+        "khach_ghe": khach,
         "ads_by_channel": ads_by_channel,
         "cskh": cskh,
         # fb_ads_daily (Mess/Đơn/ROAS chi tiết) chỉ đồng bộ 04:00 mỗi sáng — chưa

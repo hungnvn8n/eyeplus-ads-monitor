@@ -419,7 +419,7 @@
 </style>
 </head>
 <body>
-{% macro svgico(name) %}{% if name == 'trend' %}<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg>{% elif name == 'cart' %}<svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>{% elif name == 'calendar' %}<svg viewBox="0 0 24 24"><path d="M3 6h18v13H3z"/><path d="M3 10h18M8 6V3M16 6V3"/></svg>{% endif %}{% endmacro %}
+{% macro svgico(name) %}{% if name == 'trend' %}<svg viewBox="0 0 24 24"><path d="M3 17l6-6 4 4 7-7"/><path d="M14 8h6v6"/></svg>{% elif name == 'cart' %}<svg viewBox="0 0 24 24"><path d="M6 6h15l-1.5 9h-12z"/><circle cx="9" cy="20" r="1.4"/><circle cx="18" cy="20" r="1.4"/><path d="M6 6L5 3H2"/></svg>{% elif name == 'calendar' %}<svg viewBox="0 0 24 24"><path d="M3 6h18v13H3z"/><path d="M3 10h18M8 6V3M16 6V3"/></svg>{% elif name == 'users' %}<svg viewBox="0 0 24 24"><circle cx="9" cy="8" r="3.2"/><path d="M3 20c0-3.3 2.7-5.5 6-5.5s6 2.2 6 5.5"/><path d="M16.5 11.2a2.8 2.8 0 1 0-1.6-5.1"/><path d="M17 14.8c2.4.5 4 2.4 4 5.2"/></svg>{% endif %}{% endmacro %}
 <div class="safe">
 {% if not data %}
   <div class="empty">Chưa đọc được dữ liệu{{ ' — ' + err if err else '' }}<br>Tự thử lại sau {{ refresh_sec }} giây.</div>
@@ -459,11 +459,24 @@
         {% endif %}
       </div>
     </div>
+    {# Khách ghé cơ sở — thay ô "Doanh thu TMĐT hôm nay" (15/12/2026). TMĐT bán
+       trên sàn, không phát sinh theo nhịp ngày của cửa hàng nên ô đó ngày nào
+       cũng 0đ. Nguồn: API phiếu thị lực, CÙNG nguồn phễu ở /app/chandung. #}
     <div class="card kpi tone-red">
-      <div class="kpi-head"><span class="ico beige">{{ svgico('cart') }}</span><span class="kpi-label">Doanh thu TMĐT — hôm nay</span></div>
-      <div class="kpi-value"><span class="cur">đ</span><span class="cnum" data-fmt="money" data-key="kpi-tmdt-hom-nay">{{ data.tmdt.hom_nay_txt | replace('đ','') }}</span></div>
+      <div class="kpi-head"><span class="ico beige">{{ svgico('users') }}</span><span class="kpi-label">Khách ghé cơ sở — hôm nay</span></div>
+      <div class="kpi-value"><span class="cnum" data-key="kpi-khach-hom-nay">{{ data.khach_ghe.hom_nay_txt }}</span><span class="cur" style="margin-left:6px">lượt</span></div>
       <div class="kpi-delta">
-        {{ data.tmdt.don_hom_nay }} đơn · {{ data.tmdt.ty_trong_hom_nay ~ '%' if data.tmdt.ty_trong_hom_nay is not none else '—' }} DT
+        {% if data.khach_ghe.co_so_lieu %}
+          {{ data.khach_ghe.nhu_cau_hom_nay }} có nhu cầu
+          {%- if data.khach_ghe.pct_nhu_cau_hom_nay is not none %}
+            · <span class="{{ 'up' if data.khach_ghe.pct_nhu_cau_hom_nay >= 65 else 'down' }}">{{ data.khach_ghe.pct_nhu_cau_hom_nay }}%</span>
+          {%- endif %}
+          · {{ data.khach_ghe.chuyen_do_hom_nay }} chuyển đo
+        {% else %}chưa nhận được số từ phiếu thị lực{% endif %}
+      </div>
+      <div class="kpi-delta">
+        Tháng: <strong>{{ data.khach_ghe.thang_txt }}</strong> lượt
+        {%- if data.khach_ghe.pct_nhu_cau_thang is not none %} · {{ data.khach_ghe.pct_nhu_cau_thang }}% có nhu cầu{% endif %}
       </div>
     </div>
     <div class="card kpi tone-red">
