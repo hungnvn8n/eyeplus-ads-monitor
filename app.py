@@ -1185,7 +1185,11 @@ def _fb_price_map(frm: str, to: str) -> dict:
         if not cid:
             continue
         a = agg.setdefault(cid, {"spend": 0.0, "messages": 0.0, "revenue": 0.0,
-                                 "account_id": "", "name": ""})
+                                 "account_id": "", "name": "",
+                                 # Ngân sách/ngày: CBO đặt ở chiến dịch, ABO cộng
+                                 # từng nhóm quảng cáo (mỗi nhóm chỉ tính 1 lần).
+                                 "daily_budget": 0.0, "budget_type": "",
+                                 "_adsets": set()})
         if not a["name"]:
             a["name"] = str(ad.get("campaign_name") or "")
         a["spend"] += float(ad.get("spend") or 0)
@@ -1195,6 +1199,18 @@ def _fb_price_map(frm: str, to: str) -> dict:
         a["revenue"] += float(ad.get("spend") or 0) * float(ad.get("roas") or 0)
         if not a["account_id"]:
             a["account_id"] = str(ad.get("account_id") or "").replace("act_", "")
+        cbo = float(ad.get("campaign_daily_budget") or 0)
+        if cbo > 0:
+            a["daily_budget"] = cbo
+            a["budget_type"] = "CBO"
+        else:
+            asid = str(ad.get("adset_id") or "")
+            if asid and asid not in a["_adsets"]:
+                a["_adsets"].add(asid)
+                abo = float(ad.get("adset_daily_budget") or 0)
+                if abo > 0:
+                    a["daily_budget"] += abo
+                    a["budget_type"] = "ABO"
     out = {}
     for cid, a in agg.items():
         out[cid] = {
@@ -1205,6 +1221,8 @@ def _fb_price_map(frm: str, to: str) -> dict:
             # Tên để tab Inbox hiện được chiến dịch ĐANG TIÊU TIỀN mà chưa có
             # hội thoại nào gắn về — trước đây chúng biến mất khỏi bảng.
             "name": a["name"],
+            "daily_budget": a["daily_budget"] or None,
+            "budget_type": a["budget_type"],
         }
     return out
 
@@ -1238,6 +1256,16 @@ def inbox_campaign_price_api():
                     "roas": float(c.get("roas") or 0) or None,
                     "name": str(c.get("campaign_name") or ""),
                 }
+            # Ngân sách/ngày TikTok nằm ở API riêng. Hỏng thì bỏ qua, cả bảng
+            # vẫn chạy — cột ngân sách chỉ hiện dấu gạch.
+            try:
+                for cid_b, b in (tiktok_fetcher.fetch_campaign_budgets() or {}).items():
+                    row = out.get(str(cid_b))
+                    if row is not None:
+                        row["daily_budget"] = float(b.get("budget") or 0) or None
+                        row["budget_type"] = "CBO" if b.get("budget_mode") else ""
+            except Exception:
+                pass
         except Exception as e:
             return jsonify({"ok": False, "error": str(e), "price": {}}), 200
         return jsonify({"ok": True, "price": out, "date_from": frm, "date_to": to})
